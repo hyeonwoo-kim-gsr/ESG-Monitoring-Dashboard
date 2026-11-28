@@ -146,7 +146,7 @@
     "title": "롯데홈쇼핑, 성북 장위초에 '숨;편한 포레스트' 9호 조성",
     "description": "전날 진행된 완공식에는 이동규 롯데홈쇼핑 커뮤니케이션부문장을 비롯해 구해운 ESG(환경·사회·지배구조) 팀장·이미경 환경재단 대표·김경애 장위초등학교 교장과 학생대표 6명 등이 참석했다. 롯데홈쇼핑은...",
     "link": "http://www.newsis.com/view/?id=NISX20231024_0002493834&cID=13001&pID=13000",
-    "related_count": 1,
+    "related_count": 3,
     "event_type": "ENVIRONMENT_ACTION"
   },
   {
@@ -156,7 +156,7 @@
     "title": "㈜그린패키지솔루션, 이마트24 도시락에 식물성 용기 본격 납품",
     "description": "식물성 신소재 패키지 기업 '㈜그린패키지솔루션(대표이사 안성훈)'은 편의점 브랜드 이마트24의 편의점... 용기는 대나무와 사탕수수를 주원료로 한 식물성 용기로 지속가능한 산림경영과 산림보호를 위해 FSC인증을 받은...",
     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=564382",
-    "related_count": 5,
+    "related_count": 7,
     "event_type": "ENVIRONMENT_ACTION"
   },
   {
@@ -206,7 +206,7 @@
     "title": "[ESG 경영 특집] 세븐일레븐, 청계천을 아름답게",
     "description": "이번 봉사에는 세븐일레븐 임직원 30여명이 참여 했으며, 청계천의 활짝 핀 꽃 길을 만드는 '청계광장 화단 가꾸기'와 모전교부터 관수교를 잇는 청계천 일대의 잡초를 제거하고 쓰레기를 줍는 '청계천 환경 정화 활동...",
     "link": "http://www.economytalk.kr/news/articleView.html?idxno=243827",
-    "related_count": 1,
+    "related_count": 4,
     "event_type": "ENVIRONMENT_ACTION"
   },
   {
@@ -246,7 +246,7 @@
     "title": "LG유플러스, 인천광역시·롯데홈쇼핑과 NFT 생태계 확장 협력 체계 구축",
     "description": "(환경·사회·지배구조) 활동이라는 공익적 취지를 담고 있다. 롯데홈쇼핑은 지난해 8월 총 6단계 등급으로 이루어진 벨리곰 NFT를 공개했다. ‘벨리곰’ 캐릭터의 팬덤, 롯데그룹 계열사와 연계된 차별화된 혜택...",
     "link": "https://biz.chosun.com/it-science/ict/2023/10/18/LCH4YS7TBBDU7ICKELOAWEHPE4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "related_count": 3,
+    "related_count": 7,
     "event_type": "ENVIRONMENT_ACTION"
   },
   {
@@ -256,7 +256,7 @@
     "title": "BGF리테일, 4년 만에 아동 안전 벽화 봉사활동 재개",
     "description": "코로나19로 중단된 지 4년 만에 재개된 이번 봉사활동에는 BGF리테일 임직원과 CU 가맹점주 등이 참여했다. 봉사 참여자들은 평일초등학교를 둘러싼 약 45m 구간의 외벽에 길을 잃거나 기타 위급상황 시 CU로 오면...",
     "link": "https://www.kgnews.co.kr/news/article.html?no=766184",
-    "related_count": 12,
+    "related_count": 19,
     "event_type": "COMMUNITY_CSR"
   },
   {
@@ -418,5 +418,115 @@
     "link": "http://www.fnnews.com/news/202310051832436607",
     "related_count": 17,
     "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-10-18",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "협력사 ESG 강화 나선다…이마트·동반위 ‘맞손’",
+    "description": "참여기업 중 우수업체인 한울생약의 지속가능경영보고서 발간도 지원할 예정이다. 손천식 이마트 컴플라이언스담당 상무는 “최근 유럽연합(EU)에서는 원료나 부품 조달 과정에서 인권이나 환경을 침해한 사례가...",
+    "link": "http://www.kukinews.com/newsView/kuk202310180073",
+    "related_count": 3,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-10-18",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "\"중소기업 ESG 비용 지원\"…이마트, 상생협력기금 1억 출연",
+    "description": "이마트는 올해도 지속가능경영보고서를 발간하는 등 ESG 경영에 박차를 가하고 있다. '2050 넷제로(Net Zero) 탄소중립'을 목표로 에너지 효율 제고와 자원순화 시스템 확대에 힘을 쏟고 있기도 하다. 또한, 이마트는 ESG...",
+    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1009740",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-10-05",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "\"독립유공자 후손 주거 환경 개선\"…BGF리테일, 한국해비타트 기부금 전...",
+    "description": "이 날 봉사활동에는 CU가맹점주, BGF리테일 임직원 등이 참여해 일손을 거들었다. 송지택 BGF리테일 혁신부문장은 \"캠페인 종료 후 목표 달성 거리를 훌쩍 뛰어넘는 기록을 보며 고객들의 따뜻한 마음을 느낄 수 있었고...",
+    "link": "https://www.youthdaily.co.kr/news/article.html?no=136929",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-10-05",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "[드림& 이슈] '적자나도 고배당' 롯데하이마트",
+    "description": "롯데하이마트의 배당금은 최대주주인 롯데쇼핑과 특수관계인에게 지분에 따라 돌아갑니다. 하지만 롯데쇼핑을 통해 지배구조 정점에 있는 일본기업의 부를 축적하는 밑바탕을 구성하고 있다는 의혹으로부터는...",
+    "link": "http://www.newsdream.kr/news/articleView.html?idxno=47723",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_SCANDAL"
+  },
+  {
+    "date": "2023-10-04",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "\"나눔에 재미를 더하다\"…이마트24, 자체앱 통한 기부 이벤트",
+    "description": "손길이 필요한 곳에 매월 임직원들의 자발적 봉사활동을 이어간다는 방침이다. 【 청년일보=최철호 기자 】 이마트24와 사랑의열매가 나눔 문화 확산을 위해 손잡고 마련한 루비 100만 개 모금 이벤트 [사진=이마트24]",
+    "link": "https://www.youthdaily.co.kr/news/article.html?no=136845",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-10-04",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "이마트24, 사랑의열매와 손잡고 앱 내 모금 이벤트 진행",
+    "description": "지난 4월부터는 코로나19로 중단됐던 대면 봉사활동을 3년 만에 재개했다. 이마트24는 시행 가능한 사회공헌활동 방법이 다양해진 만큼 다방면으로 지원할 수 있는 방법을 고민해 상생활동을 지속해서 이어 나갈...",
+    "link": "https://www.news1.kr/articles/5188405",
+    "related_count": 3,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-10-04",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트·슈퍼, 온오프라인 공동 추석 맞이 ‘리얼스’ 친환경 캠페인...",
+    "description": "‘리얼스’는 ‘다시, 지구를 새롭게’ 한다는 의미를 담은 롯데쇼핑(023530)의 ESG(환경·사회·지배구조) 캠페인 브랜드다. 롯데마트와 슈퍼는 이번 행사를 통해 통합 이후 중점을 뒀던 상품 경쟁력 강화와 더불어...",
+    "link": "https://www.sedaily.com/NewsView/29VTDKIR1Q",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-10-04",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트와 슈퍼, 한우 선물세트 보냉가방 회수 이벤트 진행",
+    "description": "'리얼스'는 '다시, 지구를 새롭게'한다는 의미를 담은 롯데쇼핑의 ESG(환경, 사회, 지배구조) 캠페인 브랜드다. 이번 행사는 고객이 롯데마트와 슈퍼의 온오프라인 채널을 통해 한우 냉장 선물세트를 구매한 후...",
+    "link": "http://www.nextdaily.co.kr/news/articleView.html?idxno=222519",
+    "related_count": 18,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-10-04",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "한우 선물 보랭 가방 반납하면 롯데마트·슈퍼 5000원 혜택",
+    "description": "롯데마트와 롯데슈퍼가 오는 22일까지 추석 선물 세트 보랭 가방을 가져오는 고객에게 현금처럼 쓸 수 있는... 처리가 사회적 이슈가 되고 있다”며 “포장재를 최대한 회수해 재활용할 수 있도록 노력해 가겠다”고 했다.",
+    "link": "https://www.chosun.com/economy/market_trend/2023/10/04/2MA7CSJS3RAJJOFOMVAMIP6MRE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-10-04",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑, ESG 경영 선포 2년 '친환경 노력' 빛났다",
+    "description": "폐플라스틱 등 448kg을 수거했다. 일회용 페트병 약 4만 개 분량으로 수거된 쓰레기는 해양 환경문제 해결을 위한 자료로 활용된다. 정화 활동에 참여한 안혜진 롯데홈쇼핑 대리는 \"평소 환경보호의 중요성을 알면서도...",
+    "link": "http://www.newspim.com/news/view/20230927000819",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-10-03",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일 \"쿠캣, 홍콩·미국 등 11개국 수출 본격화\"",
+    "description": "(환경·사회·지배구조) 경영 강화에도 적극 나선다는 계획이다. 김은주 GS리테일 수출입파트장은 “주요 수출 유통사로 자리매김하면서 올해 1000만달러 수출 달성을 목표로 하고 있다”며 “쿠캣이 국내외 MZ세대...",
+    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01384166635769312",
+    "related_count": 3,
+    "event_type": "PARTNER_SUPPORT"
   }
 ]

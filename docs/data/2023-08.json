@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2023-08-30",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 핫 아메리카노 반값 프로모션…최저 270원",
+    "description": "한편 세븐일레븐은 ESG(환경·사회·지배구조) 경영의 일환으로 지난달 10일부터 개인 컵이나 텀블러를 이용하는 편커족(편의점 커피족)을 대상으로 하는 월간 커피 구독 서비스 '그린아메리카노'를 운영하고 있다....",
+    "link": "https://www.dt.co.kr/contents.html?article_no=2023083002109932102003&ref=naver",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-30",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "시식·홍보 코너 인력 파견받을 때, 절차 어긴 이마트",
+    "description": "이마트가 납품업자에게 갑질을 행사, 원하지 않는 파견 계약을 강요했다고 보기 어렵다는 판단이다. 류용래 유통대리점조사과장은 \"정황적으로 볼 때 납품업자들은 매출 증대를 위해 자기 사람들을 대형마트에...",
+    "link": "https://www.hankookilbo.com/News/Read/A2023083014090004503?did=NA",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-08-30",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "공정위, 이마트에 '옐로우 카드'…거부할 수 없는 납품업자 종업원 파견",
+    "description": "등 갑질을 일삼다 적발돼 공정거래위원회로부터 제재를 받았다. 30일 공정위 발표에 따르면 이마트는 지난 2019년 3월부터 2021년 3월까지 기간 동안 505개의 납품업자와 그 종업원 등의 809건의 파견약정 체결에 대한 자발적...",
+    "link": "http://www.pressman.kr/news/articleView.html?idxno=71525",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-08-30",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[ESG경영시대(85)] “바다에서 육지까지”…롯데홈쇼핑의 친환경 이야기",
+    "description": "점에서, 탄소 중립 캠페인이 전 지구촌의 핵심 과제로 부상했기 때문. 롯데홈쇼핑 또한 이런 전 세계적인 흐름에 발맞춰 기후위기 문제 해결에 동참하고 있다. 우선, 임직원 모두 해양정화 활동에 열심이다. 피서...",
+    "link": "https://www.cnbnews.com/news/article.html?no=616536",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  }
+]
