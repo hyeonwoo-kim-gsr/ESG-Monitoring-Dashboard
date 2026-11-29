@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2023-07-31",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일 하청업체 '갑질' … '355억 부당이득' 법정 선다",
+    "description": "GS리테일이 신선식품을 납품하는 하청업체로부터 350억원대 부당이득을 챙긴 혐의로 재판에 넘겨졌다.... 아니라 관여한 개인에 대해서도 지위와 역할에 상응하는 엄중한 책임을 추궁해 갑질을 근절하겠다\"고 말했다.",
+    "link": "http://www.safetimes.co.kr/news/articleView.html?idxno=206587",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-07-30",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "“하청업체로부터 350억대 뜯었다”...검찰, ‘갑질’ 혐의 GS리테일 기...",
+    "description": "GS25 편의점 운영 업체인 GS리테일이 하청업체에 김밥·도시락 등 신선식품 제조를 위탁하며 성과장려금과... 개인에 대해서도 지위와 역할에 상응하는 엄중한 책임을 추궁해 갑질이 근절되도록 하겠다”고 말했다.",
+    "link": "https://thepublic.kr/news/view/1065588609269225",
+    "related_count": 18,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-07-30",
+    "company": "롯데백화점",
+    "sentiment": "POSITIVE",
+    "title": "롯데백화점, 업계 최초 ‘인권영향평가’ 시행",
+    "description": "스카이데일리 김나윤기자 = 종합평가 89.3%… 인권존중 ESG경영 선도 ▲ 2022년 롯데쇼핑 지속가능경영 보고서 표지. 롯데백화점 제공 롯데백화점은 유통업계 최초로 ‘인권경영’ 체계를 선제적으로 구축하며 ESG 경영...",
+    "link": "http://www.skyedaily.com/news/news_view.html?ID=200397",
+    "related_count": 4,
+    "event_type": "GOVERNANCE_IMPROVE"
+  }
+]

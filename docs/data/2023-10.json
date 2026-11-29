@@ -528,5 +528,55 @@
     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01384166635769312",
     "related_count": 3,
     "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-10-24",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "숲 조성‧방송실 리모델링…아이들 위해 ‘학교’로 간 롯데홈쇼핑‧현...",
+    "description": "BGF임직원, CU가맹점주 등 참가자들이 경기도 평택시 평일초등학교에서 아동 안전 벽화 그리기 봉사활동 후 기념촬영을 하고 있다. [사진=BGF리테일] BGF리테일은 이달부터 아동 안전 벽화 그리기 봉사활동을 재개했다....",
+    "link": "https://www.news2day.co.kr/article/20231024500128",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-10-24",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[브리핑] 현대홈쇼핑·롯데홈쇼핑·NS홈쇼핑·공영홈쇼핑",
+    "description": "(환경·사회·지배구조) 경영에 앞장설 것\"이라고 말했다. 23일 (왼쪽부터) 롯데홈쇼핑 이동규 커뮤니케이션부문장, 서울 장위초등학교 김경애 교장, 환경재단 이미경 대표가 서울 장위초등학교에 야외공연장이 어우러진...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2049888",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-10-18",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 서울시설공단과 함께하는 환경 캠페인 '청계아띠' 6번째 참...",
+    "description": "이번 봉사에는 세븐일레븐 임직원 30여명이 참여 했으며, 청계천의 활짝 핀 꽃 길을 만드는 '청계광장 화단 가꾸기'와 모전교부터 관수교를 잇는 청계천 일대의 잡초를 제거하고 쓰레기를 줍는 '청계천 환경 정화 활동...",
+    "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=43590",
+    "related_count": 3,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-10-18",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "\"청계천을 아름답게 가꿔요\"…대상·세븐일레븐 임직원, '청계아띠' 봉사...",
+    "description": "대상과 세븐일레븐이 청계천 정화활동에 참여했다. 대상과 세븐일레븐은 지난 17일 서울 청계천에서 진행된 서울시 산하 서울시설공단이 주관하는 '청계아띠' 활동에 참여했다고 18일 밝혔다. '청계아띠'는 청계천을...",
+    "link": "https://www.asiatoday.co.kr/view.php?key=20231018010009088",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-10-18",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "청계천 화단 만들고 쓰레기 줍고...세븐일레븐, 환경 정화 활동",
+    "description": "이번 봉사에는 세븐일레븐 임직원 30여명이 참여해 청계천 꽃길을 만드는 청계광장 화단 가꾸기와 청계천 일대의 잡초를 제거하고 쓰레기를 줍는 청계천 환경 정화 활동을 벌였다. 장아름 세븐일레븐 ESG경영팀장은...",
+    "link": "http://www.fnnews.com/news/202310180934368536",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
   }
 ]

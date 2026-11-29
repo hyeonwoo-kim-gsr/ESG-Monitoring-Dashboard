@@ -38,5 +38,425 @@
     "link": "https://www.cnbnews.com/news/article.html?no=616536",
     "related_count": 1,
     "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-31",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "[유통팔달] '사면초가' GS리테일, 소송장에 잼버리 청구서 날아든다",
+    "description": "[앵커] 그러고 보니 아워홈과 GS리테일, 모두 범LG가네요. 그런가 하면 사법리스크도 만만치 않아요. 납품업체들에 갑질을 한 사안인데, 소송이 진행 중이죠? [기자] 요즘 편의점 업계는 새롭고 다양한 상품을 누가 더...",
+    "link": "https://biz.sbs.co.kr/article_hub/20000133706?division=NAVER",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-08-31",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[소비자가 뽑은 참 좋은 브랜드-롯데홈쇼핑] 캐릭터 벨리곰·가상인간 ...",
+    "description": "롯데홈쇼핑은 현대홈쇼핑, GS홈쇼핑, CJ온스타일, NS홈쇼핑, 홈앤쇼핑, 공영홈쇼핑 등 쟁쟁한 경쟁사들을... 2022년에는 의류 폐기물을 섬유 패널로 업사이클링해 친환경 도서관을 구축하고 있다. [소비자가만드는신문=]",
+    "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=686209",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-30",
+    "company": "세븐일레븐",
+    "sentiment": "NEGATIVE",
+    "title": "CU·세븐일레븐·본죽 등 가맹점 상대 고리 대부업 수준의 갑질",
+    "description": "BGF리테일(CU)을 비롯한 세븐일레븐 등 일부 업체는 법정 최고이자율인 20%의 연체이자를 부과하면서... 앞선 2021년 가맹본사의 갑질로 ‘계모터치’라는 불명예를 얻었던 맘스터치는 15%의 지연이자를 부과하는 반면...",
+    "link": "http://www.skyedaily.com/news/news_view.html?ID=204184",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-08-29",
+    "company": "롯데백화점",
+    "sentiment": "POSITIVE",
+    "title": "[생활경제 이슈] 비비안, 롯데백화점 우수 브랜드 대상 커피차 이벤트 ...",
+    "description": "비비안이 롯데백화점의 우수 브랜드로 선정돼 커피차 프로모션을 지원받았다. 비비안은 지난 28일 서울... 청주기상지청은 \"돌풍이 부는 곳이 있겠으니 시설물 관리와 보행자 안전사고, 낙뢰 사고에 유의해야 한다\"고...",
+    "link": "http://www.lawissue.co.kr/view.php?ud=202308290829242101204ead0791_12",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-26",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[대형마트 할인행사] 롯데마트, 홈플러스, 이마트...이번주 행사-휴무일...",
+    "description": "8월 넷째 주 이마트, 홈플러스, 롯데마트의 할인행사와 휴무일을 알아본다. 사진 = 이마트 제공 이마트는... 이 제품은 페트병을 재활용한 원단을 활용해 제작한 가방에 담아 제공된다. 친환경 ASC 인증을 받은 '자이언트...",
+    "link": "https://www.mhns.co.kr/news/articleView.html?idxno=560068",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-24",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "유통가 협력사 결제대금 지급 속도는 롯데쇼핑>이마트>지마켓 순",
+    "description": "등 불공정거래가 발생하는 경우가 많았기 때문이다. BGF리테일(282330)·세븐일레븐·이마트에브리데이는 모두 10일~30일 이내 결제 대금 지급이 이뤄졌으며 신세계(004170)도 10~15일 이내 100% 대금을 준 것으로 공시했다....",
+    "link": "https://www.sedaily.com/NewsView/29TJ6QDMBG",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-24",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 해군순항훈련 후원 행사…올해로 9번째",
+    "description": "세븐일레븐은 그동안 ‘나라사랑’을 주제로 ESG(환경·사회·지배구조) 활동을 전개해왔다. 2014년부터 제6보병사단‧제31보병사단 등 군부대 장병들을 위해 3억5000만원 상당 물품을 후원하기도 했다. 올해는 현역...",
+    "link": "https://www.joongang.co.kr/article/25187102",
+    "related_count": 9,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-24",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "대한민국 해군 응원…세븐일레븐, 사관학교에 9년간 후원 이어와",
+    "description": "세븐일레븐 나라사랑 캠페인은 2014년 시작된 ESG(환경·사회·지배구조) 활동이다. 해군순항훈련 후원의 경우 2015년 광복 70주년, 해군창설 70주년을 맞아 세븐일레븐과 해군사관학교가 첫 후원의 연을 맺으며...",
+    "link": "http://news.mt.co.kr/mtview.php?no=2023082414392113217",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-21",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 우수 협력사에 친환경 패키징 지원",
+    "description": "CJ온스타일이 ESG(환경·사회·지배구조) 우수 협력사 30곳에 총 1억 원 상당의 종이테이프 및 종이 워터팩을 지원한다. 21일 CJ온스타일에 따르면 이번 사업은 협력사의 자체적인 ESG 경영 역량을 강화하기 위해서다....",
+    "link": "http://www.fnnews.com/news/202308211814348341",
+    "related_count": 20,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-21",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 력사 자체 ESG 역량 강화 위해 종이 테이프·워터백 지원",
+    "description": "▲CJ온스타일이 협력사에 지원하는 종이 테이프와 종이 워터백/사진=CJ온스타일 제공  CJ온스타일이 ESG(환경·사회·지배구조) 우수 협력사 30곳에 총 1억 원 상당의 종이 테이프 및 종이 워터팩을 지원한다고 21일 밝혔다....",
+    "link": "https://www.socialvalue.kr/news/view/1065602641756855",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-21",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 종이 포장재 지원 사업 진행",
+    "description": "CJ온스타일은 21일 \"ESG(환경·사회·지배구조) 우수 협력사 30곳에 총 1억원 상당의 종이 테이프 및 종이 워터팩을 지원한다\"고 밝혔다. 이번 사업은 협력사의 자체적인 ESG 경영 역량을 강화하기 위해서다. 협력사당 종이...",
+    "link": "http://www.sportsq.co.kr/news/articleView.html?idxno=455767",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-12",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, 고객참여형 유기동물 후원 캠페인",
+    "description": "현대홈쇼핑이 캠페인을 통해 한국유기동물복지협회에 기부한 사료는 총 24톤에 달한다. 사진=현대홈쇼핑 우선 캠페인 기간 내 현대H몰에서 금액에 관계없이 익일 배송 상품을 구매하는 고객 한 명(1인당 1회)당 사료...",
+    "link": "http://www.slist.kr/news/articleView.html?idxno=474005",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-11",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "이마트, 지속가능상품 판매 급증…1년 새 2500억 늘어",
+    "description": "11일 데이터뉴스가 이마트의 지속가능경영보고서를 분석한 결과, 지난해 지속가능상품 매출은 6739억 원으로, 전년(4180억 원)보다 61.2% 증가했다. 이마트의 지속가능상품은 친환경, 원재료·소싱, 건강·안전으로...",
+    "link": "http://datanews.co.kr/news/article.html?no=128650",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-10",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "[더벨][유통가 스코프3 리포트]GS리테일, 정보 공개 확대 '반값택배·우...",
+    "description": "GS리테일은 2022 지속가능경영보고서에서부터 스코프3 정보를 본격 공개하기 시작했다. GS리테일의 스코프3은 경쟁사 BGF리테일보다 정보 공개 범위가 넒어 선제적인 노력으로 평가된다. BGF리테일은 3개 카테고리의...",
+    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202308071244504720104162",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2023-08-10",
+    "company": "BGF",
+    "sentiment": "NEGATIVE",
+    "title": "[WIKI 현장] 정부기관 지적도 무용지물…BGF리테일 자회사 BGF로지스, 여...",
+    "description": "예치지 못한 상황에 대부분 발생하는 산업 재해를 방지하기 위해서는 기업의 철저한 사고 방지 대응책 수립이 요구된다. BGF리테일 측은 \"BGF로지스 소속 직원들은 100% 안전화를 착용하고 있다. 인력도급계약에 의거 현장...",
+    "link": "http://www.wikileaks-kr.org/news/articleView.html?idxno=141700",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2023-08-10",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "강성현 롯데마트·슈퍼 대표…'쿨 코리아 챌린지' 참여",
+    "description": "강 대표는 \"이번 챌린지를 통해 많은 기업에서 일상생활 속 실천할 수 있는 친환경 활동에 많은 관심을 가졌으면 한다\"며 \"롯데마트와 슈퍼는 앞으로도 꾸준한 ESG(환경·사회·지배구조) 경영활동을 통해 지속할 수 있는...",
+    "link": "http://news.mt.co.kr/mtview.php?no=2023081011415058593",
+    "related_count": 8,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-09",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "잇단 악재에 ‘시끌한’ GS리테일, 하반기 전략은",
+    "description": "GS25, 잼버리 대회 '바가지' 논란·사법리스크 2분기 성적표는 '호실적', 하반기 이미지 회복 必 GS리테일이... 이처럼 ‘바가지’와 ‘갑질’ 등 외부적인 리스크가 큰 상황이지만 출시하는 상품들이 긍정적인 반응을...",
+    "link": "http://www.fntimes.com/html/view.php?ud=202308082116011048b5b890e35c_18",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-08-09",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "[데스크칼럼] GS리테일, 영업익 늘었다는데…'잼버리 바가지' 꼭 이래야...",
+    "description": "편의점 GS25를 운영하는 GS리테일 측은 \"행사 장소가 갯벌이다 보니 대형 천막과 냉동 컨테이너, 포클레인과... 분위기를 반전시키기엔 역부족이다. 행사가 끝나는 날까지 안전사고 없이 무사히 돌아가길 바랄뿐이다.",
+    "link": "https://www.news2day.co.kr/article/20230809500168",
+    "related_count": 3,
+    "event_type": "CONTROVERSY"
+  },
+  {
+    "date": "2023-08-09",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 강소농 협업 2주년 기념 감사패 증정",
+    "description": "오후에는 참석 인원들과 더불어 세븐일레븐 제주지사 직원 15명이 추가로 합류해 다같이 문계희씨 부부의 천혜향 농가에서 일손돕기 봉사활동을 진행한다. 한편 세븐일레븐의 지역 농가 협업 상품은 소비자들에게도 좋은...",
+    "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=124266",
+    "related_count": 11,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-09",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "강소농 협업 2주년…세븐일레븐 파우치음료 매출 60%↑",
+    "description": "부부, 농진청 기술보급과 관계자 및 이한휘 세븐일레븐 제주지사장 등이 참석했다. 오후에는 세븐일레븐 제주지사 직원 15명이 합류해 문계희씨 부부의 천혜향 농가에서 일손을 보태는 봉사활동을 진행했다.",
+    "link": "https://www.sedaily.com/NewsView/29TCA4VHG7",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-09",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐 경영주, 말복 앞두고 쪽방촌 주민 위해 1천만원 쾌척",
+    "description": "행사장에는 심상백, 임흥숙 경영주를 비롯해 세븐일레븐 경영주봉사단 소속 경영주, 이우식 세븐일레븐 운영본부장을 포함한 본사 임직원 등 20여명이 참석해 자리를 빛냈다. 세븐일레븐은 경영주들의 나눔활동을...",
+    "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=25144",
+    "related_count": 9,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-09",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 중소 H&B 브랜드사 발굴...'온큐베이팅' 2기 모집",
+    "description": "이에 CJ온스타일은 최근 로가의 차별적 원료 기술 및 ESG(환경·사회·지배구조) 가치 실현 가능성을 높게 평가하여 1억원 지분투자를 단행했다. 브랜드 스케일업 기회를 제공하는 온큐베이팅에 참가를 원하는 기업은...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2045095",
+    "related_count": 2,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-08-08",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "하청 갑질·잼버리 폭리.. GS리테일 망신살",
+    "description": "GS리테일 제공 편의점 GS25 운영사인 GS리테일이 사법리스크와 이미지 훼손으로 큰 타격을 입고 있다. 먼저 서울중앙지검 공정거래조사부(부장검사 이정섭)는 지난달 27일 GS리테일과 GS리테일의 전직 전무(MD부문장)...",
+    "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=235544",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-08-08",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "'엎친 데 덮친 격'…GS리테일, 업황 부진에 대내외 잡음까지",
+    "description": "공정위는 지난해 8월 하청업체들로부터 성과장려금 등을 뜯어낸 행위에 대해 과징금 243억6800만원과 시정명령을 부과했는데, GS리테일은 이 처분에 불복해 소송을 제기했다. 공정위가 부과한 과징금은 하도급법 위반...",
+    "link": "https://view.asiae.co.kr/article/2023080801194146884",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-08-08",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "[생활경제 이슈] 세븐일레븐 심상백∙임흥숙 경영주, 서울역쪽방상담소...",
+    "description": "행사장에는 심상백, 임흥숙 경영주를 비롯해 세븐일레븐 경영주봉사단 소속 경영주, 이우식 세븐일레븐 운영본부장을 포함한 본사 임직원 등 20여명이 참석해 자리를 빛냈다. 세븐일레븐은 경영주들의 나눔활동을...",
+    "link": "http://www.lawissue.co.kr/view.php?ud=202308081758137418204ead0791_12",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-08",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[브리핑]롯데홈쇼핑·NS홈쇼핑·현대홈쇼핑·공영홈쇼핑",
+    "description": "현대홈쇼핑이 캠페인을 통해 한국유기동물복지협회에 기부한 사료는 총 24톤에 달한다. 현대홈쇼핑은 캠페인 기간 내 현대H몰에서 금액에 관계없이 익일 배송 상품을 구매하는 고객 한 명(1인당 1회)당 사료 1㎏, 캠페인...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2045030",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-08",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, 고양이의 날 맞아 유기동물 후원 캠페인",
+    "description": "[사진=현대홈쇼핑] 현대홈쇼핑은 캠페인 기간 내 현대H몰에서 금액에 관계없이 익일 배송 상품을 구매하는 고객 한 명(1인당 1회)당 사료 1kg, 캠페인 게시글에 달린 응원 댓글 1개당 사료 1kg씩 최대 3톤을 기부할...",
+    "link": "http://www.newspim.com/news/view/20230808000974",
+    "related_count": 18,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-08",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑 \"길냥이와 댕댕이에게 특별한 선물을\"",
+    "description": "현대홈쇼핑이 캠페인을 통해 한국유기동물복지협회에 기부한 사료는 총 24톤(t)에 달한다. 현대홈쇼핑은 캠페인 기간 내 현대H몰에서 금액에 관계없이 익일 배송 상품을 구매하는 고객 한 명(1인당 1회)당 사료 1kg...",
+    "link": "http://www.womentimes.co.kr/news/articleView.html?idxno=61730",
+    "related_count": 2,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-08",
+    "company": "신세계백화점",
+    "sentiment": "POSITIVE",
+    "title": "신세계백화점, ESG 진심…친환경 매출 매년 우상향",
+    "description": "신세계백화점이 친환경 상품 매출을 지속적으로 늘리며 ESG경영에 힘 쓰고 있다. 8일 데이터뉴스가 신세계 지속가능경영보고서를 분석한 결과, 지난해 친환경 매출은 431억 원으로, 전년(383억 원)보다 12.5% 늘었다....",
+    "link": "http://www.datanews.co.kr/news/article.html?no=128719",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-06",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "검찰 기소에 행사비 우회 전가 의혹까지…또다시 불거진 GS리테일 '갑질...",
+    "description": "최근 편의점 GS25를 운영하는 GS리테일의 '갑질 논란'이 또다시 수면위로 떠올랐다. 하도급법 위반 혐의로 법인과 전 임원이 재판에 넘겨진 가운데, 할인 행사 비용을 우회적으로 업체들에게 떠넘기려했다는 또다른...",
+    "link": "https://www.sportschosun.com/ext/2023-08-06/202308070100044450005668",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-08-04",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "불리한 정보 알고도 미고지?…GS리테일, 1심 소송서 일부 패소",
+    "description": "다만, 시설 위약금 등은 불공정 거래행위로 인한 것으로 보기 어려워 A씨가 부담해야 한다고 봤다. A씨와 GS리테일은 이에 모두 불복해 항소 절차가 이뤄지고 있다. 이 같은 보도에 대해 GS리테일 관계자는 “현재...",
+    "link": "https://mdtoday.co.kr/news/view/1065591399571966",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-08-04",
+    "company": "롯데마트",
+    "sentiment": "NEGATIVE",
+    "title": "[단독] 法 \"롯데마트 주차장 추락사, 롯데도 책임…안전설비 없었다\"",
+    "description": "A씨는 2020년 10월 승용차를 몰고 롯데마트 영종도점 지상주차장 3층에서 4층으로 올라가던 중, 오른쪽으로... 사고 후 부산 연제구청은 해당 마트에 적합한 추락방지 시설이 없었다며 과징금 250만원을 부과했다.",
+    "link": "https://www.joongang.co.kr/article/25182475",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2023-08-04",
+    "company": "현대백화점",
+    "sentiment": "POSITIVE",
+    "title": "[ESG 어디까지 왔나]-㊶현대백화점, 업계 최초 재생 플라스틱 용기 도입...",
+    "description": "법인이 '현대백화점H&S'가 되면서 물적분할했고, 2003년에 인터넷쇼핑몰 영업부문을 현대홈쇼핑으로... ◆ 탄소중립을 향한 길 현대백화점은 탄소중립 달성을 위해 현대백화점그룹 차원의 중장기 로드맵과...",
+    "link": "http://www.lkp.news/news/articleView.html?idxno=34753",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-03",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "‘과장된 예상 매출액’으로 가맹 계약 체결한 ‘GS리테일’...법원 “영...",
+    "description": "다만 재판부는 시설 위약금의 경우 불공정 거래행위로 인한 것으로 보기 힘들어 A씨가 부담해야 한다고 판단했으며, 직접 납입한 근거가 없는 가맹계약금 역시 GS리테일이 환급할 이유가 없다고 판단했다. 한편...",
+    "link": "https://thepublic.kr/news/view/1065591498048928",
+    "related_count": 2,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-08-03",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑, 업계 최초 준법 경영 국제 인증 ISO 37301 획득",
+    "description": "3일 롯데홈쇼핑에 따르면 ISO가 2021년 4월 제정한 ISO37301은 기업의 준법 경영과 지배구조, 윤리 경영 등이 글로벌 수준에 부합한다고 공인하는 국제 인증 규격이다. 회사 경영 전반의 컴플라이언스 정책과 리스크 대응...",
+    "link": "http://www.fnnews.com/news/202308031406555723",
+    "related_count": 2,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2023-08-03",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[더벨]현대홈쇼핑, '방송 욕설 규제' 방송평가위원회 신설",
+    "description": "2022 지속가능경영보고서에 따르면 현대홈쇼핑은 작년 7월 방송평가위원회를 새로 꾸린 것으로 확인됐다. 방송 출연자와 방송의 진정성, 공익성 제고를 위해 설치된 것으로 파악됐다. 이경렬 대외협력담당 상무가...",
+    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202307311519316840103812",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2023-08-03",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "[기자수첩]엘피아 붕괴·롯데백화점 화재 공통점은 '안전불감증'",
+    "description": "롯데백화점에서 지난주 일어난 화재 사건에서도 공통점을 발견할 수 있다. 한쪽에서는 아비규환 속 대피를... 이번 화재 사고는 롯데 내 안전불감증이 여전히 만연해 있음을 다시 한번 보여줬다. 현장에 있던 고객들은...",
+    "link": "http://www.dizzotv.com/site/data/html_dir/2023/08/03/2023080380170.html",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2023-08-02",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[브리핑] 롯데마트·이마트24",
+    "description": "(환경·사회·지배구조)학회(SUBAC)와 진행한 5주간의 '유통 ESG 실무 체험'의 대장정을 마치는 수료식을... 이천수가 출연한 이마트24의 고물가 잡아라 콘셉트영상 갈무리./이미지=이마트24 ◇ 이마트24, 이천수 출연 '고물가...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2044621",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-08-02",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, 지속가능경영보고서 발간",
+    "description": "임대규 현대홈쇼핑 사장은 \"지속가능경영보고서 발간을 통해 ESG 경영 추진 성과와 비전에 대한 정보를 투명하게 공개하고 다양한 이해관계자와 적극적으로 소통할 것\"이라고 말했다.",
+    "link": "http://www.wsobi.com/news/articleView.html?idxno=209466",
+    "related_count": 39,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2023-08-01",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "이마트24, 다양한 보이스피싱 사기 피해 예방",
+    "description": "1일 이마트24에 따르면 8월 한 달간 경기북부경찰청과 손잡고 진행하는 이 캠페인은 전국 6600여 개 이마트24 점포 내 설치된 계산대 화면에 '경찰∙검찰 등 국가기관은 개인정보를 요구하지 않습니다'라는 보이스피싱...",
+    "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=264270",
+    "related_count": 8,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-01",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "이마트24, 경기북부경찰청과 함께 전화금융사기 예방 캠페인 전개",
+    "description": "이번 전화금융사기 예방 캠페인을 통해 전국 6600여 개 이마트24 점포 내 설치된 계산대 화면에 '경찰∙검찰 등 국가기관은 개인정보를 요구하지 않습니다'라는 보이스피싱 사기 예방 안내문을 공지한다. 이마트24는...",
+    "link": "https://www.econovill.com/news/articleView.html?idxno=620353",
+    "related_count": 12,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-08-01",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "'기관 사칭 보이스피싱 주의' 경기북부경찰-이마트24, 예방 캠페인",
+    "description": "이에 따라 경찰은 전국 약 6600여 개 이마트24 편의점 내에 설치된 계산대 화면에 '경찰·검찰 등 국가기관은 개인정보를 요구하지 않습니다'라는 기관사칭형 전화금융사기 예방 안내문을 게재하기로 했다....",
+    "link": "http://www.newsis.com/view/?id=NISX20230801_0002397899&cID=10817&pID=14000",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
   }
 ]
