@@ -1,20 +1,18 @@
 {
-  "last_updated": "2026-12-01T09:51:43+09:00",
+  "last_updated": "2026-12-01T10:31:20+09:00",
   "bills_total": 286,
-  "laws_total": 46,
+  "laws_total": 27,
   "since": "2024-12-01",
   "last_stats": {
-    "bills": {
-      "cands": 71,
-      "prefilter_no": 62,
-      "triage_no": 0,
+    "laws": {
+      "cands": 93,
+      "prefilter_no": 79,
+      "triage_no": 5,
       "relevant": 0,
-      "irrelevant": 0,
-      "no_text": 8,
-      "pending": 1
+      "irrelevant": 9,
+      "no_text": 0,
+      "pending": 0
     }
   },
-  "last_failures": [
-    "법령: 요청 실패: https://www.law.go.kr/DRF/lawSearch.do (HTTPSConnectionPool(host='www.law.go.kr', port=443): Max retries exceeded with u)"
-  ]
+  "last_failures": []
 }
