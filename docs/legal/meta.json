@@ -1,15 +1,24 @@
 {
-  "last_updated": "2026-12-01T10:31:20+09:00",
-  "bills_total": 286,
-  "laws_total": 27,
+  "last_updated": "2026-12-01T10:55:22+09:00",
+  "bills_total": 121,
+  "laws_total": 10,
   "since": "2024-12-01",
   "last_stats": {
+    "bills": {
+      "cands": 292,
+      "prefilter_no": 14,
+      "triage_no": 0,
+      "relevant": 121,
+      "irrelevant": 149,
+      "no_text": 8,
+      "pending": 0
+    },
     "laws": {
-      "cands": 93,
-      "prefilter_no": 79,
-      "triage_no": 5,
-      "relevant": 0,
-      "irrelevant": 9,
+      "cands": 27,
+      "prefilter_no": 0,
+      "triage_no": 0,
+      "relevant": 10,
+      "irrelevant": 17,
       "no_text": 0,
       "pending": 0
     }
