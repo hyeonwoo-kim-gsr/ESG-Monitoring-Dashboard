@@ -42,7 +42,7 @@
     "title": "한밭대 융합경영학과 학생들, 롯데홈쇼핑 라이브커머스 대학대전 우수상",
     "description": "국립한밭대 융합경영학과 학생들이 롯데홈쇼핑이 주관한 '2026년 하반기 모바일 라이브커머스 대학대전'에서... 이성호 융합경영학과 교수는 \"학생들이 관련 분야의 전 과정을 직접 경험하며 실무역량을 키우고 기업의 ESG...",
     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114877",
-    "related_count": 2
+    "related_count": 1
   },
   {
     "date": "2026-12-01",
@@ -51,7 +51,7 @@
     "title": "홈쇼핑 브랜드평판 2026년 12월 빅데이터…1위 롯데홈쇼핑·2위 공영홈쇼...",
     "description": "1위 롯데홈쇼핑 브랜드는 참여지수 389,836, 미디어지수 397,614, 소통지수 484,578, 커뮤니티지수 384,768, 사회공헌지수 318,731이 되면서 브랜드평판지수 1,975,527로 분석됐다. 지난 11월 브랜드평판지수 1,861,045와...",
     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632174",
-    "related_count": 3
+    "related_count": 2
   },
   {
     "date": "2026-12-01",
@@ -105,6 +105,123 @@
     "title": "한빛예술단·신세계백화점, 5일 대구서 어린이 음악 동화 ‘조금은 특별...",
     "description": "신세계백화점은 2012년 공식 후원 협약 이후 한빛예술단에 연습 공간과 정기 공연 등을 지원해 왔으며, 2026년 1월 열린 ‘2025 대한민국 예술과 기업 동반성장 대상’에서 우수기업상을 받았다. 올해도 어린이 창작극을...",
     "link": "https://n.news.naver.com/mnews/article/366/0001208521?sid=103",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "[유통 돋보기] 코웨이·매일유업·CJ제일제당·스타벅스·GS리테일, 연말...",
+    "description": "기부금은 사회복지공동모금회와 초록우산, 열매나눔재단 등 19개 기관에 전달되며 취약계층과 결식 우려 아동, 미혼모 가정 지원, 환경 보호 등에 활용된다. GS리테일이 운영하는 GS25는 지난 11월 19~25일 배달...",
+    "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9133",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "GS리테일",
+    "sentiment": "UNCERTAIN",
+    "title": "[리테일 인사이드] 쿠팡·11번가·이마트24·신세계몰·GS25...\"레고 특가...",
+    "description": "장영철 쿠팡 사회공헌실 전무(왼쪽)와 신훈 희망브리지 사무총장이 '소방공무원 긴급출동키트 지원 사업... GS리테일이 운영하는 편의점 GS25는 서울 최저기온이 영하권으로 내려간 지난달 19~25일 배달 매출이 직전...",
+    "link": "http://www.kdfnews.com/news/articleView.html?idxno=191712",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-01",
+    "company": "GS리테일",
+    "sentiment": "UNCERTAIN",
+    "title": "CU·GS25·세븐일레븐 1~3위…편의점 브랜드 빅데이터 6% 증가",
+    "description": "CU를 운영하는 BGF리테일은 편의점 사업을 중심으로 상품 경쟁력과 차별화된 콘텐츠 확보에 주력하고... 1만4938, 사회공헌지수 5만1663으로 집계됐다. 전체 순위는 CU, GS25, 세븐일레븐, 이마트24, 미니스톱에 이어...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509805",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "BGF",
+    "sentiment": "UNCERTAIN",
+    "title": "'정공법' 택한 BGF...증손회사 규제 풀어야 할까 [화제의 리포트]",
+    "description": "이번 주 화제의 리포트로는 엄수진 한화투자증권 애널리스트가 지난 11월 23일 발간한 ‘ESG: 증손회사를 손자회사로 끌어올린, BGF에코스페셜티 사례’를 선정했다. 반도체 등 첨단산업의 투자를 확대하기 위한 규제...",
+    "link": "https://n.news.naver.com/mnews/article/050/0000114062?sid=101",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-01",
+    "company": "BGF",
+    "sentiment": "UNCERTAIN",
+    "title": "[BGF리테일 인사추적] 민승배 사장 승진… 임형근 5년 만에 전무로",
+    "description": "BGF리테일은 2021년 임민재, 2023년 심재준을 상생협력실장으로 발탁한 바 있다. 지난해에는 커뮤니케이션실장을 맡았던 손지욱 수석이 해당 조직으로 이동했다. 한 수석의 선임으로 상생협력실에서는 2년 연속...",
+    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084918",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "이마트",
+    "sentiment": "UNCERTAIN",
+    "title": "이마트 남원점, 김장김치 172박스 기탁…왕정동 취약계층에 전달",
+    "description": "사회공헌 활동을 펼쳐 나가겠다\"고 전했다. 박상연 왕정동 지역사회보장협의체 민간위원장은 2016년부터 빠짐없이 후원해온 이마트에 감사를 표하고, 도움이 필요한 곳을 직접 방문해 김치를 전하겠다고 밝혔다. 김민주...",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3770437",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "롯데홈쇼핑",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데홈쇼핑 ‘크리에이터 클래스’, 대학생이 라방 판매까지...11월 '대...",
+    "description": "이 관계자는 \"롯데홈쇼핑 쇼호스트가 대학생 서포터즈와 함께 시각장애 아동을 위한 목소리 기부를 10년째 이어오고 있다는 소식에 의미 있는 활동이라는 반응도 나왔다\"고 덧붙였다. ※ 데이터 기사는 생성형 AI를...",
+    "link": "https://www.thebigdata.co.kr/view.php?ud=202612020749451105d0a8833aad_23",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "현대홈쇼핑",
+    "sentiment": "UNCERTAIN",
+    "title": "현대홈쇼핑 분할 D-12…'500억 확약' 이행 방향 촉각",
+    "description": "현대홈쇼핑은 협력사 상생펀드 집행률과 지원기업 수를 각각 변경승인 신청 당시 수준 이상으로 유지해야 한다. 아울러 주주 배당을 결정하거나 특수관계자에게 자금 대여 또는 지급보증·담보 등을 제공할 때는 이사회...",
+    "link": "https://www.newsway.co.kr/news/view?ud=2026120215394842627",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "CJ온스타일",
+    "sentiment": "UNCERTAIN",
+    "title": "CJ프레시웨이·CJ온스타일, 지역사회공헌 인정기업 2년 연속 선정·'온스...",
+    "description": "CJ프레시웨이는 '2026 지역사회공헌 인정제'에서 2년 연속 인정기업으로 선정됐으며, CJ온스타일은 모바일... 추진해 온 공로를 인정받았다. 지역사회공헌 인정제는 비영리단체와의 협력을 통해 지역사회 복지 향상에...",
+    "link": "https://www.wsobi.com/news/articleView.html?idxno=323004",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "롯데백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데백화점 전주점 '전북도지사 표창' 수상",
+    "description": "롯데백화점 전주점이 지역사회와 상생을 위한 지속적인 사회공헌 활동 성과를 인정받아 표창을 수상하는 영예를 안았다. 2일 롯데백화점 전주점은 보건복지부와...",
+    "link": "http://www.breaknews.com/1256205",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "롯데백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "전북바이오진흥원·롯데백화점 전주점, 지역사회공헌 성과 인정받아",
+    "description": "사회공헌활동 실적과 함께 ESG 경영 실천 노력도 종합 평가한다. 바이오진흥원은 발달장애인과 함께하는 케어팜 활동과 지역 취약계층을 위한 정기적인 기부 등으로 지역 상생에 힘써 왔다. 롯데백화점 전주점(점장 김대홍)...",
+    "link": "http://www.jeollailbo.com/news/articleView.html?idxno=818608",
+    "related_count": 4
+  },
+  {
+    "date": "2026-12-02",
+    "company": "현대백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "기부 받은 패딩의 재탄생···현대백화점, 취약계층 아동 겨울나기 지...",
+    "description": "이번 기부는 현대백화점의 고객 참여형 사회공헌 활동인 '따뜻한 자원순환 프로젝트'의 일환이다. 고객이 기부한 패딩의 충전재를 활용해 새로운 제품을 제작하고 이를 에너지취약계층에 전달하는 사업이다....",
+    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499517",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "company": "신세계백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "[Weekly 백화점·면세점] 신세계백화점·롯데백화점·현대백화점",
+    "description": "■ 신세계백화점, 현대 미술 작가 '장 줄리앙' 개인전 전시 신세계백화점이 세계적인 현대 미술 작가인 장... ■ 현대백화점, 취약가구 아동에 ESG 프로젝트 머플러 2000개 기부 현대백화점은 서울특별시와 함께 서울시...",
+    "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820697",
     "related_count": 1
   }
 ]
