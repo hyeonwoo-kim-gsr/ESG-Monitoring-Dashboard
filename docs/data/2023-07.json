@@ -16,7 +16,7 @@
     "title": "“하청업체로부터 350억대 뜯었다”...검찰, ‘갑질’ 혐의 GS리테일 기...",
     "description": "GS25 편의점 운영 업체인 GS리테일이 하청업체에 김밥·도시락 등 신선식품 제조를 위탁하며 성과장려금과... 개인에 대해서도 지위와 역할에 상응하는 엄중한 책임을 추궁해 갑질이 근절되도록 하겠다”고 말했다.",
     "link": "https://thepublic.kr/news/view/1065588609269225",
-    "related_count": 18,
+    "related_count": 19,
     "event_type": "LEGAL_SANCTION"
   },
   {
@@ -28,5 +28,35 @@
     "link": "http://www.skyedaily.com/news/news_view.html?ID=200397",
     "related_count": 4,
     "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2023-07-27",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "납품업체에 갑질해 356억 부당이익 혐의… GS리테일 재판에",
+    "description": "GS25 편의점과 GS더프레시(수퍼마켓)를 운영하는 GS리테일이 도시락 납품업체로부터 부당이득을 챙긴 혐의로... 법인 외에도 개인에 대해서까지 엄중한 책임을 추궁해 '갑질'이 근절될 수 있도록 할 것\"이라고 말했다.",
+    "link": "https://www.hankookilbo.com/News/Read/A2023072711000005774?did=NA",
+    "related_count": 7,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-07-27",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "檢, ‘350억대 하도급법 위반’ GS리테일‧前임원 불구속 기소",
+    "description": "이투데이=김이현 기자 | 판촉비·정보제공료 등 명목으로 335억 원 부당수취 GS리테일의 ‘하도급 업체 갑질’ 사건을 수사해온 검찰이 350억 원대 부당이득을 챙긴 혐의로 법인과 전직 임직원을 재판에 넘겼다....",
+    "link": "https://www.etoday.co.kr/news/view/2270006",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-07-27",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일, 하청업체에 350억 부당이득 혐의 기소",
+    "description": "위탁한 하도급대금의 2배에 달하는 금액 이하의 벌금에 처할 수 있다. 이와 관련 GS리테일 측은 “이 건은 지난해 8월 공정위로부터 과징금이 부과된 사안으로 현재  행정소송이 진행 중”이라고 말했다. 뉴데일리 강필성",
+    "link": "https://biz.newdaily.co.kr/site/data/html/2023/07/27/2023072700143.html",
+    "related_count": 2,
+    "event_type": "UNFAIR_TRADE"
   }
 ]
