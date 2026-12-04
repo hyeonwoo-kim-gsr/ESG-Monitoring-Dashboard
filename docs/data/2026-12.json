@@ -69,7 +69,7 @@
     "title": "롯데홈쇼핑, 12월 홈쇼핑 평판 197만 점 '1위'…CJ온스타일 11% 급등 '3위...",
     "description": "커뮤니티, 사회공헌 지표로 세분화해 산출했으며, 신제품런칭센터의 브랜드 유통 정성평가를 종합 가중치로 반영했다. 상세 지표를 살펴보면 1위를 독주한 롯데홈쇼핑은 브랜드평판지수 197만 5527로 분석됐다....",
     "link": "http://www.popcornnews.net/news/articleView.html?idxno=142199",
-    "related_count": 1
+    "related_count": 3
   },
   {
     "date": "2026-12-01",
@@ -204,7 +204,7 @@
     "title": "전북바이오진흥원·롯데백화점 전주점, 지역사회공헌 성과 인정받아",
     "description": "사회공헌활동 실적과 함께 ESG 경영 실천 노력도 종합 평가한다. 바이오진흥원은 발달장애인과 함께하는 케어팜 활동과 지역 취약계층을 위한 정기적인 기부 등으로 지역 상생에 힘써 왔다. 롯데백화점 전주점(점장 김대홍)...",
     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=818608",
-    "related_count": 4
+    "related_count": 3
   },
   {
     "date": "2026-12-02",
@@ -321,6 +321,15 @@
     "title": "대구 신세계백화점 장학금 받은 청소년, 천 명 넘는다…\"든든한 버팀목...",
     "description": "개점 10주년을 맞는 신세계백화점 대구점이 그동안 천 명이 넘는 학생들에게 장학금을 지급한 것으로... 또 지역 어린이들을 위한 문화·체험 활동 지원, 인근 전통시장과의 상생을 위한 위생 관리와 고객 서비스 교육...",
     "link": "https://n.news.naver.com/mnews/article/079/0004216582?sid=102",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-04",
+    "company": "현대백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "[가치ON] 정관장ㆍ현대백화점ㆍ빙그레ㆍ신세계면세점",
+    "description": "최근에는 단순 기부를 넘어 기업의 전문성과 자원을 활용한 참여형 사회공헌 활동이 늘어나며 ESG 경영의... ◇ 현대백화점, 서울 에너지취약가구 아동에 업사이클 머플러 전달 현대백화점은 서울시와 에너지취약가구...",
+    "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51201",
     "related_count": 1
   }
 ]
