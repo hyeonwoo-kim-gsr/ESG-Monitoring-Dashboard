@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-04T19:55:33+09:00",
+  "last_updated": "2026-12-05T12:15:15+09:00",
   "bills_total": 121,
   "laws_total": 10,
-  "since": "2024-12-04",
+  "since": "2024-12-05",
   "last_stats": {
     "bills": {
-      "cands": 5,
-      "prefilter_no": 0,
-      "triage_no": 0,
+      "cands": 61,
+      "prefilter_no": 53,
+      "triage_no": 2,
       "relevant": 0,
-      "irrelevant": 0,
+      "irrelevant": 1,
       "no_text": 5,
       "pending": 0
     },
