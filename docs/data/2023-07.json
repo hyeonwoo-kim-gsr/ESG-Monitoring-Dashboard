@@ -56,7 +56,217 @@
     "title": "GS리테일, 하청업체에 350억 부당이득 혐의 기소",
     "description": "위탁한 하도급대금의 2배에 달하는 금액 이하의 벌금에 처할 수 있다. 이와 관련 GS리테일 측은 “이 건은 지난해 8월 공정위로부터 과징금이 부과된 사안으로 현재  행정소송이 진행 중”이라고 말했다. 뉴데일리 강필성",
     "link": "https://biz.newdaily.co.kr/site/data/html/2023/07/27/2023072700143.html",
-    "related_count": 2,
+    "related_count": 6,
     "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-07-28",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "[단독] 실적ㆍ주가 나락인데…이마트 소액주주 뿔났다",
+    "description": "특히 최근 이마트가 임직원들에게 성과급을 지급한 것과 관련해 \"불공정한 이익 배분\"이라며 회사 측에 강력 항의했다. 28일 유통업계에 따르면 이마트는 지난 21일 임직원을 대상으로 상반기 성과급을 지급했다. 이와...",
+    "link": "https://news.mtn.co.kr/news-detail/2023072816543064036",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_SCANDAL"
+  },
+  {
+    "date": "2023-07-27",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일, 하청업체 등쳐오다 끝내 법정 심판대",
+    "description": "검찰 관계자는 GS리테일의 중소납품업체데 대한 갑질 사건과 관련, \"거래 관계에서 우월한 지위를 이용해 거래 질서를 교란하는 행위에 대해 엄중히 책임을 묻겠다\"고 말했다 앞서 공정거래위원회는 GS리테일을...",
+    "link": "http://www.nongaek.com/news/articleView.html?idxno=86218",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-07-27",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 베트남서 친환경 경영 드라이브…비닐봉지 싹 없앤다",
+    "description": "'세계 비닐봉지 없는 날' 행사 성공적 일회용 비닐봉지 70㎏ 절감 효과  롯데마트가 베트남에서 친환경... 완전한 탄소 중립 실천을 하겠다는 것이다. 국내에서도 친환경 경영은 활발하다. 롯데웰푸드는 우유 포장재를...",
+    "link": "https://www.theguru.co.kr/news/article.html?no=57439",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-07-25",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 베트남 10대 브랜드에 선정",
+    "description": "연간 132만 킬로와트(kW)의 전력을 생산해 전력을 직접 매장에 사용함으로써 탄소 중립에 앞장서고 있다는 평가다. 롯데마트가 '2023년 베트남 10대 유명 브랜드'에 선정됐다. 사진은 롯데마트 빈점.(사진...",
+    "link": "https://www.theguru.co.kr/news/article.html?no=57300",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2023-07-24",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "[더벨]GS리테일, 성장 정체 속 주류행사 논란 '강제 vs 제안'",
+    "description": "만약 GS리테일이 승소하게 되면 과징금 등을 납부하지 않아도 될 가능성이 크다. 문제는 이러한 논란이 반복되면서 GS리테일에 대한 위상에 흠이 가고 있다는 점이다. 할인 행사 비용 등을 납품업체에 전가시키려 했다는...",
+    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202307201054414120108677",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-07-24",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "[더벨][지속가능경영 리뷰]BGF리테일, '대표 직속' 신종하 경영기획실장...",
+    "description": "출처=BGF리테일 2022 지속가능경영 보고서 발췌 안전보건 조직은 체인화 편의점 사업 운영·지원 업무를 수행하는 본사, 영업관리·개발 업무를 수행하는 현장, 수급인의 안전보건 확보 의무를 수행하는 협력사 등 세...",
+    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202307170040562250103058",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2023-07-24",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "서울시-세븐일레븐, 쪽방촌 특화형 푸드마켓 '온기창고'로 생필품 지원",
+    "description": "이날 서울시와 세븐일레븐은 동행스토어 '온기창고' 운영을 위한 업무 협약식과 개소식 기념행사를 열었고 내빈들은 동행스토어에서 거동이 불편한 주민들을 위해 물품을 대신 구매해 전달하는 봉사활동을 실시했다. 특히...",
+    "link": "http://www.newsworks.co.kr/news/articleView.html?idxno=722052",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-07-24",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "김해시, 이마트서 휴가철 탄소중립 실천 캠페인 개최",
+    "description": "김해시, 이마트서 휴가철 탄소중립 실천 캠페인 개최 김해시는 휴가철을 맞아 김해시기후·환경네트워크와 함께 24일 이마트 김해점에서 ‘뜨거운 여름, 지구를 향한 그린라이트(Light)’를 주제로 탄소중립 실천 캠페인을...",
+    "link": "https://www.viva100.com/main/view.php?key=20230724010007173",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-07-20",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "[단독] 검찰, ‘하도급법 위반 혐의’ GS리테일 임원 공정위에 고발요청",
+    "description": "이투데이=이수진, 김이현 기자 | 판촉비·정보제공료 등 명목 222억 원 부당 수취 의혹 GS리테일의 ‘하도급 업체 갑질’ 사건을 수사 중인 검찰이 공정거래위원회(공정위)에 고발요청권을 행사했다. 당초 GS리테일...",
+    "link": "https://www.etoday.co.kr/news/view/2267824",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-07-20",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 서울시 손잡고 쪽방촌 특화형 푸드마켓 '동행스토어' 연다",
+    "description": "장아름 세븐일레븐 환경·사회·지배구조(ESG) 팀장은 “동행스토어 협약을 통해 쪽방촌 주민 분들의 자활을 지원하고 일자리를 창출하는 등 지속가능한 상생 모델로 만들어가고자 한다”고 말했다.",
+    "link": "https://www.etnews.com/20230720000256",
+    "related_count": 8,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-07-20",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "쪽방촌에 편의점 문 연다…세븐일레븐, 서울시와 '동행'",
+    "description": "세븐일레븐이 서울 쪽방촌 후원 10주년을 맞아 특별한 ‘환경·사회·지배구조(ESG)’ 활동을 진행한다. 세븐일레븐은 서울시와 20일 오후 서울시 용산구 동자동 소재 서울역쪽방상담소 동행스토어에서 동행스토어 1호점...",
+    "link": "https://www.sedaily.com/NewsView/29S7EJHB87",
+    "related_count": 2,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-07-20",
+    "company": "현대백화점",
+    "sentiment": "POSITIVE",
+    "title": "CJ·LS·현대백화점·셀트리온·네이버·카카오 등 집중호우 복구 성금 ...",
+    "description": "집중 호우로 대규모 인명·재산 피해가 발생한 가운데 기업들은 성금 및 물품 기부, 현장 서비스 등 피해... 이마트에브리데이도 생수, 컵라면 등 2만여 개 등 구호 물품을 전달하기로 했다. 이밖에도 매일유업(식음료...",
+    "link": "http://www.greened.kr/news/articleView.html?idxno=305050",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-07-20",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "'갑질 인정' 공정위 손 들어준 法...하이마트 2연패에도 상고 진행하나",
+    "description": "그러나 롯데마트는 이에 불복해 지난 2021년 2월 4일 행정소송을 제기했다. 납품업체 파견 종업원들이 다른 업체 상품을 판매하거나 신용카드 발급, 상조서비스 가입 등과 같은 자신이 제휴한 회사들의 서비스를 판매한...",
+    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=657361",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-07-20",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "공정위, '파견적 부당이용' 롯데하이마트 소송전 승소",
+    "description": "공정위는 지난 2020년 12월 대규모유통업법 위반으로 롯데하이마트에 시정명령과 과징금 10억원을 부과한 바 있다. 공정위는 롯데하이마트가 납품업자로부터 파견 받은 종업원을 장기간 대규모로 부당하게 사용한 점...",
+    "link": "http://www.wolyo.co.kr/news/articleView.html?idxno=226720",
+    "related_count": 6,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-07-20",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, 친환경 경영 가속화...장비 재활용으로 71억 원 절감, 폐식용...",
+    "description": "20일 GS리테일의 '2022년 지속가능경영보고서'에 따르면 지난해 냉장비·가구·간판 등 장비 재활용을 통한 절감 비용은 71억3000만 원을 기록했다. 지난 2021년 대비 4%, 2021년 대비 33%나 증가한 수치다. 같은 기간...",
+    "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=683616",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-07-19",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일, 주류업체에 판촉비용 전가 논란...주류면허법 위반 소지",
+    "description": "GS리테일은 지난 2월에도 수급사업자에게 성과장려금과 판촉비 등의 명목으로 222억원가량의 이익을 부당하게 수취한 혐의로 공정거래위원회로부터 검찰 고발 당한 바 있다. 당초 공정위는 시정명령과 함께 과징금...",
+    "link": "https://thepublic.kr/news/view/1065602383532522",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-07-19",
+    "company": "이마트24",
+    "sentiment": "NEGATIVE",
+    "title": "“안 샀는데 결제됐다?”...이마트24 ‘무인점포’서 결제 오류 논란",
+    "description": "18일자 <디지털타임스> 단독 보도에 따르면, 이마트24 무인편의점 키오스크에 개인정보를 입력한 소비자가 자신이 사지 않은 물건이 결제됐다는 신용카드 승인문자를 받았다. 완전 무인매장인 이마트24...",
+    "link": "https://thepublic.kr/news/view/1065592333883321",
+    "related_count": 2,
+    "event_type": "CONTROVERSY"
+  },
+  {
+    "date": "2023-07-19",
+    "company": "이마트에브리데이",
+    "sentiment": "POSITIVE",
+    "title": "[집중호우 피해주민 돕기] 이마트에브리데이, 이재민 구호물품 지원",
+    "description": "한편, 이마트에브리데이는 기업의 사회적 책임 이행을 위해 재난상황에 대한 피해 복구를 지원하고 있다. 2020년 8월 경북 지역 수해 복구를 위해 1200만원을 기부했으며 지난해 3월, 경북 울진과 강원도 지역에 산불이...",
+    "link": "https://www.ekn.kr/web/view.php?key=20230719010005407",
+    "related_count": 3,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-07-17",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트·콘진원, K-콘텐츠 미래 경쟁력 강화 협업",
+    "description": "롯데마트는 지난 13일 서울 삼성동 코엑스에서 한국콘텐츠진흥원과 국내 우수 중소 콘텐츠 기업의 유통 지원 및 콘텐츠 IP(지적재산권) 분야의 대중소기업 동반성장을 위한 업무협약을 체결했다고 7일 밝혔다. 이번...",
+    "link": "https://www.dt.co.kr/contents.html?article_no=2023071702109932102008&ref=naver",
+    "related_count": 7,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-07-17",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 한국콘텐츠진흥원과 콘텐츠 IP 산업 동반성장 업무협약 체결",
+    "description": "롯데마트는 지난 13일 서울 삼성동 코엑스에서 한국콘텐츠진흥원과 국내 우수 중소 콘텐츠 기업의 유통 지원 및 콘텐츠 IP(지적재산권) 분야의 대중소기업 동반성장을 위한 업무협약을 체결했다. 이번 업무협약은 지난...",
+    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=287116",
+    "related_count": 2,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-07-17",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 신인 디자이너와 중소 콘텐츠 기업 지원",
+    "description": "한국콘텐츠진흥원과 콘텐츠 IP 산업 동반성장 업무협약 체결 롯데마트가 K-콘텐츠 미래 경쟁력 강화에... 강성현 롯데마트 롯데슈퍼 대표이사와 조현래 한국콘텐츠진흥원장 등이 참석했다. 이번 업무협약의 목적은 국내...",
+    "link": "https://www.ebn.co.kr/news/view/1585084/?sc=Naver",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
   }
 ]
