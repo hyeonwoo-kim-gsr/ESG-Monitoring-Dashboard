@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2023-05-31",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일, 또 '갑질' …입점업체 매장 일방 축소 논란",
+    "description": "GS리테일이 소상인 입주업체의 매출은 고려치 않고 매장 축소 등을 일방적으로 통보했다는 갑질 논란에 휩싸였다. 반면 GS리테일 측은 이 사실을 계약 전부터 충분히 알렸다는 입장이다. 30일 유통업계와 일부 언론의...",
+    "link": "http://www.nongaek.com/news/articleView.html?idxno=85913",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-05-31",
+    "company": "BGF",
+    "sentiment": "NEGATIVE",
+    "title": "BGF리테일 CU 편의점, ‘납품업체에 갑질 있었나’ 공정위 현장 조사 받...",
+    "description": "▲고속도로 휴게소 편의점 매장/사진=CU 제공  편의점 CU 운영사 BGF리테일이 납품업체와의 갑질이 있었는지에 대한 의혹이 불거지고 있다. 31일 업계에 따르면 공정위는 CU 본사가 대규모유통업법을 위반했는지...",
+    "link": "https://www.socialvalue.kr/news/view/1065592121786960",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-05-30",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "[관점뉴스] BGF리테일, 3년 연속 ESG 'A등급' 받은 비결은",
+    "description": "PB상품 재활용 등급 표기, 친환경 용기 및 소모품 적용 확대 등을 시행하고 있다. 사회 부문은 CU의 비즈니스 인프라를 활용한 공익적인 기능에서 높은 평가를 받았다. BGF리테일은 지자체, 경찰청, 행정안전부 등...",
+    "link": "https://www.news2day.co.kr/article/20230530500097",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2023-05-30",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일-동반위, 2023년도 협력사 ESG 지원사업 1호 협약 체결",
+    "description": "G(지배구조) 모든 주요 지표를 준수 및 개선하는 성과를 보였습니다. 한편, 2022년도 협력사 ESG 지원 사업 협약에는 CJ온스타일 동반성장 협약 기업 중 19개 협력사가 참여했습니다. CJ온스타일과 동반위는 참가...",
+    "link": "http://www.segye.com/content/html/2023/05/30/20230530505331.html?OutUrl=naver",
+    "related_count": 21,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-05-30",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 중소기업 ESG 지원에도 만전",
+    "description": "제정 ▲산업재해 방지 위한 안전보건공단 위험성 평가 실시 ▲비윤리적 이슈 제보할 수 있는 고충처리 위원회 운영 등 ESG의 모든 주요 지표를 준수하고 개선하는 노력을 보였다. 한편 CJ온스타일은 2022 협력사 ESG...",
+    "link": "http://www.updownnews.co.kr/news/articleView.html?idxno=304697",
+    "related_count": 5,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-05-26",
+    "company": "BGF",
+    "sentiment": "NEGATIVE",
+    "title": "[단독] 공정위 조사 시작하자 ‘사내 소통 게시판’ 닫은 BGF리테일",
+    "description": "이번 조사는 공정위가 지난해 11월 유통 분야 거래 관행 실태조사 이후 “편의점의 경우 불공정 거래가 심화하고 있다”며 감시 강화를 예고한 데 따른 조치로 보인다. BGF리테일은 공정위 조사에 맞춰 사내 익명 게시판...",
+    "link": "https://www.mk.co.kr/article/10746068",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-05-26",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일 '호국 보훈의 달' 맞아 현충원 환경 정비 봉사활동 진행",
+    "description": "6월 '호국 보훈의 달'에 앞서 GS리테일 경영진들이 현충원 봉사활동에 나섰다. GS리테일은 이달 24일, 다가오는 현충일을 맞이하여 국립서울현충원 환경 정비 봉사활동을 진행하며 호국 보훈의 의미를 되새기고...",
+    "link": "http://www.wsobi.com/news/articleView.html?idxno=202110",
+    "related_count": 15,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-05-25",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF에코머티리얼즈, 소재 전문 기업 KNW 인수",
+    "description": "특히 BGF에코머티리얼즈가 기존 플라스틱 사업 영역에서 구축한 신소재, 재활용소재, 바이오소재뿐 아니라 KNW가 보유하고 있는 기능성 소재와 그 자회사인 플루오린코리아가 강점을 보이고 있는 특수가스 소재 쪽으로...",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=136106",
+    "related_count": 11,
+    "event_type": "ENVIRONMENT_ACTION"
+  }
+]

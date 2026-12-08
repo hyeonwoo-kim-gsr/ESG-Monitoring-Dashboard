@@ -222,5 +222,55 @@
     "link": "http://www.dailyimpact.co.kr/news/articleView.html?idxno=98687",
     "related_count": 1,
     "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-06-02",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 한강공원서 환경정화 행사 개최… 시민‧임직원 동참",
+    "description": "이번 행사에선 지난 5월 참가 신청한 일빈 시민 및 롯데마트‧슈퍼 임직원 약 300여명이 잠실 청소년... 쓰레기 수거를 완료한 참가자들에게는 친환경 목재 완주 메달, RE:EARTH 황마 에코백 및 행사를 후원한...",
+    "link": "https://www.donga.com/news/Economy/article/all/20230602/119601392/1",
+    "related_count": 3,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-06-02",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 깨끗한 한강공원 만드는 '2023 RE:EARTH 푸르깅' 개최",
+    "description": "치열한 경쟁을 뚫고 참가 접수에 성공한 일반 시민 및 롯데마트와 슈퍼 임직원 약 3백여명이 2일(금) 오후... 행사를 후원한 '탄소창고'의 각종 친환경 목재 상품 등 다양한 리워드와 함께 롯데월드 티켓 등의...",
+    "link": "http://www.nextdaily.co.kr/news/articleView.html?idxno=219379",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-06-01",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑, 인천 하나개해수욕장 입양…환경 정화 활동 전개",
+    "description": "롯데홈쇼핑 커뮤니케이션 이동규 부문장은 \"향후 다양한 지역의 반려해변을 추가로 입양해 ESG(환경·사회·지배구조)경영을 통한 사회적 책임을 다할 것\"이라고 말했다.",
+    "link": "http://www.newsfreezone.co.kr/news/articleView.html?idxno=474004",
+    "related_count": 8,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-06-01",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[브리핑] NS홈쇼핑·공영홈쇼핑·롯데홈쇼핑·CJ온스타일",
+    "description": "롯데홈쇼핑은 ESG(환경·사회·지배구조) 경영의 일환으로 친환경 활동을 강화하고 있다. 2020년 12월에는 환경부 및 환경재단과 '미세먼지 취약계층 보호 및 기후 위기 대응을 위한 업무 협약'을 체결했다. 이동규...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2040860",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-06-01",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑, 반려해변 입양하고 바다 가꾸기 나섰다",
+    "description": "롯데홈쇼핑은 친환경 활동을 통한 ESG(환경·사회·지배구조) 경영 일환으로 반려해변 가꾸기에 나서게 됐다. 인천 하나개해수욕장을 시작으로 서울·경기·강원·제주도 등 다양한 지역 반려해변에서 정화 활동을...",
+    "link": "https://www.news1.kr/articles/5064261",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
   }
 ]
