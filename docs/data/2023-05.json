@@ -178,5 +178,167 @@
     "link": "http://www.incheonilbo.com/news/articleView.html?idxno=1195209",
     "related_count": 1,
     "event_type": "LABOR_DISPUTE"
+  },
+  {
+    "date": "2023-05-18",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS샵 '2023 소비자 피해예방 공모전' 후원",
+    "description": "GS샵이 (사)한국소비자교육지원센터(이하 'KOINCE')에서 주관하는 '2023 소비자 피해예방 공모전'을 후원한다.... 한국소비자원장, GS리테일 홈쇼핑 사장상으로 상장과 상금 150만 원씩을 수여하는 등 총 1천만 원의 상금을...",
+    "link": "http://www.wsobi.com/news/articleView.html?idxno=201203",
+    "related_count": 5,
+    "event_type": "COMMUNITY_CSR",
+    "source_company": "GS샵"
+  },
+  {
+    "date": "2023-05-17",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "[Who Is ?] 강희석 이마트 대표이사 겸 SSG닷컴 대표이사 사장",
+    "description": "정 부회장이 창고형 매장 이마트 트레이더스와 복합쇼핑몰 스타필드, 편의점 이마트24, 온라인몰 SSG닷컴... '환경경영' 측면에서는 2050 탄소중립 목표에 기여하기 위해 에너지 절감 등을 통해 기후변화에 대응하고...",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=315424",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-15",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "'형만한 아우없다'…현대백화점 형제의 '대조적 경영'",
+    "description": "현대백화점그룹 정교선 부회장의 '갑질'과 무책임 경영방식이 도마 위에 올랐다. 현대백화점 그룹은... 돼지고기를 일례로 들면 삼겹살 1kg를 1만4500원에 납품할 때 롯데마트는 '삼겹살데이' 등 할인행사에 맞춰 9100원에...",
+    "link": "http://www.nongaek.com/news/articleView.html?idxno=85824",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-05-15",
+    "company": "현대백화점",
+    "sentiment": "POSITIVE",
+    "title": "대⋅중소유통 상생협력 파트너(8) 현대백화점",
+    "description": "유통사와 △갤러리아백화점 △롯데백화점 △신세계백화점 △현대백화점 △AK플라자 등 5개 대형 백화점의... 아울러 현대백화점은 탄소중립 실천을 위한 365 리사이클 캠페인을 연중 진행하고, 100% 재생용지를 활용한...",
+    "link": "http://www.kbiznews.co.kr/news/articleView.html?idxno=93984",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-05-15",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일X아름다운가게, '친환경으로 지구 구하기' 캠페인 실시",
+    "description": "통해 ESG 활동을 벌이고 있다. 일상에서 함께하는 나눔플랫폼 GS리테일은 환경의 중요성에 대해 생각할 수 있는 기회를 제공하고자, 지난 21년부터 헌 옷 등을 기부받아 이를 활용한 업사이클링 제품으로 만드는...",
+    "link": "http://www.popcornnews.net/news/articleView.html?idxno=39528",
+    "related_count": 4,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-14",
+    "company": "세븐일레븐",
+    "sentiment": "NEGATIVE",
+    "title": "[비즈토크<하>] '임창정 소주' 지킨다더니…세븐일레븐 하루 만에 꼬리",
+    "description": "세븐일레븐, '소주한잔' 재고 처리 후 더 이상 판매 않기로 장세욱 동국제강 부회장 '럭스틸' 홍보맨 자처... -동국제강이 분할을 거쳐 지배구조를 전면 개편하는 것은 1954년 회사 설립 후 69년 만에 겪는 가장 큰 변화라고...",
+    "link": "http://news.tf.co.kr/read/economy/2017778.htm",
+    "related_count": 2,
+    "event_type": "CONTROVERSY"
+  },
+  {
+    "date": "2023-05-13",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "현대백화점 '지문등록' 캠페인, 인권침해 '논란'",
+    "description": "현대백화점이 전개하고 있는 미아방지 '지문인식' 캠페인이 자칫 개인 인권침해의 우려도 있어 일각에서는... 관련 전문가들은 \"지문을 매개로 각종 개인정보를 연결해 개인의 사생활에 대한 광범위한 정보 수집과...",
+    "link": "http://www.newsbrite.net/news/articleView.html?idxno=172517",
+    "related_count": 1,
+    "event_type": "CONTROVERSY"
+  },
+  {
+    "date": "2023-05-11",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일 '모바일 영수증' 탄소중립포인트 3000만 원 달성",
+    "description": "GS리테일은 환경부가 추진 중인 탄소중립포인트 제도에 동참하고 있다.(자료=GS리테일) GS리테일은 지난해부터 탄소중립포인트 참여기업으로 활동 중이다. GS&POINT와 탄소중립포인트에 가입하고 GS리테일 전용 앱인...",
+    "link": "http://www.newsfreezone.co.kr/news/articleView.html?idxno=468299",
+    "related_count": 3,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-11",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑‧BBQ‧다이소, ‘가정의 달’ 맞이 소외이웃에 情나눔",
+    "description": "롯데홈쇼핑은 지난 10일 가정의 달을 맞아 영등포지역 독거 어르신, 한부모 가정을 초청해 장수사진 및... (환경·사회·지배구조) 활동이다. BBQ 관계자는 \"가정의 달을 맞이해 지역 아이들이 즐거운 5월을 보낼 수 있도록...",
+    "link": "https://www.news2day.co.kr/article/20230511500088",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-05-10",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "[생활경제 이슈] 세븐일레븐, ‘산리오캐릭터즈 리유저블백’ 단독 출시...",
+    "description": "용도로 재활용이 가능하다. 세븐일레븐 ‘산리오캐릭터즈 리유저블백’의 인기 요인은 해당 제품이 MZ세대의 트렌드에 적중했기 때문이다. 리유저블백은 홍대 등 젊음의 거리에서 환경에 관심이 큰 MZ세대들이 명품...",
+    "link": "http://www.lawissue.co.kr/view.php?ud=202305101924189586204ead0791_12",
+    "related_count": 4,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-09",
+    "company": "이마트",
+    "sentiment": "UNCERTAIN",
+    "title": "[200대기업 ESG TOP30] 이마트, 전방위적 ESG 경영 강화...\"작은 실천 모...",
+    "description": "다만 공정거래위원회가 유통업체 갑질, 하도급법 위반 등으로 이마트를 상대로 직권 조사한 바 있다. 또한 제주지역 이마트 노동자들은 기본급 92만원의 저임금과 위법한 야간근로 동의 절차 등 노동실태를...",
+    "link": "http://www.sporbiz.co.kr/news/articleView.html?idxno=650634",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2023-05-08",
+    "company": "현대홈쇼핑",
+    "sentiment": "NEGATIVE",
+    "title": "방심위, 욕설·고인모욕 방송 현대홈쇼핑·CJ온스타일 법정제재",
+    "description": "징계', '과징금'으로 구분된다. 법정 제재부터는 방송사 재허가·재승인 시 감점 사유가 된다. 현대홈쇼핑과 CJ온스타일은 두 쇼호스트에 대해 무기한 출연 정지를 하고 사과하는 등 수습에 나섰지만, 방심위 중징계는...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2039194",
+    "related_count": 7,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-05-07",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, '탄소중립포인트' 누적 3000만원 돌파 '성과'",
+    "description": "GS리테일이 적극 실행 중인 ‘탄소중립포인트 제도’.(사진=GS리테일) 탄소중립포인트는 환경부가 지난해 1월부터 시행 중인 녹색생활 실천분야 제도 중 하나다. 국민의 탄소중립 생활 실천 문화 확산을 위해 일상...",
+    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01489126635606624",
+    "related_count": 21,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-07",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS샵, 종이 年 10t 절감한 비결은",
+    "description": "이정선 GS샵 물류부문장은 “유통회사의 경우 회사 자체적인 ESG(환경·사회·지배구조) 활동도 중요하지만 협력사와 함께 실천할 수 있는 아이디어가 더 중요하다고 생각한다”며 “협력사가 먼저 원하고...",
+    "link": "https://www.hankyung.com/economy/article/2023050776771",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION",
+    "source_company": "GS샵"
+  },
+  {
+    "date": "2023-05-05",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "2023년 햇마늘, 롯데마트-롯데슈퍼 '사전예약'으로 만난다",
+    "description": "이넷뉴스 = 롯데마트와 롯데슈퍼가 오는 10일까지 일주일 간 2023년산 햇마늘 사전예약을 진행한다. 사전예약... 함께 지속 가능한 경영을 추구하는 롯데마트와 어린이 안전사고 예방으로 가정의 행복을 위해 힘쓰는...",
+    "link": "http://www.enetnews.co.kr/news/articleView.html?idxno=11799",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-05-05",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[포토] 롯데마트, 어린이날 맞아 '듀라셀'과 어린이 안전 ESG 캠페인 진행",
+    "description": "오정현 롯데마트 라이프스타일팀 MD는 \"고객, 지역사회와 함께 지속 가능한 경영을 추구하는 롯데마트와 어린이 안전사고 예방으로 가정의 행복을 위해 힘쓰는 듀라셀이 2년 연속 펼치는 안전 캠페인이라 의미가...",
+    "link": "http://www.asiaa.co.kr/news/articleView.html?idxno=124276",
+    "related_count": 4,
+    "event_type": "COMMUNITY_CSR"
   }
 ]
