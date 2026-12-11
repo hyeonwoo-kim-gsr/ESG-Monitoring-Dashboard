@@ -1,27 +1,11 @@
 {
-  "last_updated": "2026-12-10T19:10:28+09:00",
+  "last_updated": "2026-12-11T20:19:30+09:00",
   "bills_total": 121,
   "laws_total": 11,
-  "since": "2024-12-10",
-  "last_stats": {
-    "bills": {
-      "cands": 36,
-      "prefilter_no": 27,
-      "triage_no": 1,
-      "relevant": 0,
-      "irrelevant": 3,
-      "no_text": 5,
-      "pending": 0
-    },
-    "laws": {
-      "cands": 20,
-      "prefilter_no": 11,
-      "triage_no": 8,
-      "relevant": 0,
-      "irrelevant": 1,
-      "no_text": 0,
-      "pending": 0
-    }
-  },
-  "last_failures": []
+  "since": "2024-12-11",
+  "last_stats": {},
+  "last_failures": [
+    "의안: 요청 실패: https://open.assembly.go.kr/portal/openapi/TVBPMBILL11 (HTTPSConnectionPool(host='open.assembly.go.kr', port=443): Max retries exceeded )",
+    "법령: 요청 실패: https://www.law.go.kr/DRF/lawSearch.do (HTTPSConnectionPool(host='www.law.go.kr', port=443): Max retries exceeded with u)"
+  ]
 }
