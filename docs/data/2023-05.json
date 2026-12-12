@@ -340,5 +340,95 @@
     "link": "http://www.asiaa.co.kr/news/articleView.html?idxno=124276",
     "related_count": 4,
     "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-05-08",
+    "company": "현대홈쇼핑",
+    "sentiment": "NEGATIVE",
+    "title": "정윤정씨 욕설 방송 현대홈쇼핑 경고 처분…\"재허가 감점사유\"",
+    "description": "징계', '과징금' 등으로 구분된다. 법정 제재부터는 방송사 재허가·재승인 시 감점 사유다. 방심위 결정에 앞서 CJ온스타일과 현대홈쇼핑은 두 쇼호스트에 대해 각각 무기한 출연 정지를 결정했다. 한편 방심위는 식품...",
+    "link": "https://www.news1.kr/articles/5039733",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-05-08",
+    "company": "현대홈쇼핑",
+    "sentiment": "NEGATIVE",
+    "title": "‘막말’ 쇼호스트, 출연 홈쇼핑도 잇단 제재…현대홈쇼핑 ‘경고’·C...",
+    "description": "됐던 현대홈쇼핑에 대해 '경고'를 결정했다. 방심위 결정은 '문제없음', 행정지도 단계인 '의견제시'와 '권고', 법정 제재인 '주의', '경고', '프로그램 정정·수정·중지나 관계자 징계', '과징금'으로 구분된다. 법정...",
+    "link": "http://news.heraldcorp.com/view.php?ud=20230508000670",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-05-02",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일 허연수의 '두 얼굴' …상생 외치면서 부단한 '갑질'",
+    "description": "그러면서 공정당국이 현재와 같은 솜방망이 처벌을 지속하고 오너 일가의 무책임 경영의 구태를 탈피하지 않는 한 GS리테일의 갑질문화는 쉽게 바뀌지 않을 것으로 관측했다.",
+    "link": "http://www.nongaek.com/news/articleView.html?idxno=85754",
+    "related_count": 2,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-05-02",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[DP-ESG리포트] '김상현 호' 롯데마트가 ESG에 진심인 이유",
+    "description": "(사진=롯데쇼핑) \"롯데쇼핑은 유통사로서 탄소중립에 기여하는 모범사례가 돼 사회적으로 선한 영향을... 샤롯데봉사단이 전국 22개 하천에서 '지역 하천 플로깅'을 진행한데 이어 롯데마트와 슈퍼 임직원, 일반...",
+    "link": "http://www.thedailypost.kr/news/articleView.html?idxno=92719",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2023-05-01",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 환경의날 기념 '2023 RE:EARTH 푸르깅' 개최",
+    "description": "샤롯데봉사단이 전국 22개 하천에서 '지역 하천 플로깅'을 진행한데 이어 이번에는 롯데마트 및 슈퍼... 김혜영 롯데마트 ESG(환경·사회·지배구조)팀장은 \"6월 5일 환경의 날을 맞아 임직원과 시민 모두가 함께 참여할...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2038718",
+    "related_count": 4,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-01",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "\"결으며 푸른지구 만들어요\"…롯데마트, 친환경캠페인 '푸르깅' 개최",
+    "description": "이번에는 롯데마트 및 슈퍼임직원, 그리고 일반 시민들을 대상으로 참가 범위를 확대해 플로깅 행사를... 폐플라스틱 장난감을 업사이클링해 재생플라스틱 원료로 만들어진 교육 재료로 재탄생시킬 예정이다. 'TOYS...",
+    "link": "https://www.asiatoday.co.kr/view.php?key=20230501010000362",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-01",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 환경의 날 맞아 깨끗한 한강공원 만들기 프로젝트",
+    "description": "롯데마트 측은 \"올해 행사는 롯데마트 및 슈퍼 임직원, 일반 시민을 대상으로 참가 범위를 확대했다\"고... 기부받은 폐플라스틱은 장난감으로 업사이클링해 재탄생 된다. 김혜영 롯데마트 ESG팀장은 “6월 5일 환경의 날을...",
+    "link": "http://www.fnnews.com/news/202305011335345551",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-01",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, 한강 공원에서 300명 규모 플로깅 연다",
+    "description": "진행하며 롯데마트 및 슈퍼 임직원, 일반 시민들을 대상으로 참가 범위를 확대했다. '푸르깅'이란 자연의... NGO 사단법인 트루와 협업해 진행하는 친환경 캠페인으로 소비자로부터 기부받은 폐플라스틱 장난감을...",
+    "link": "https://www.news1.kr/articles/5032663",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-05-01",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트, \"푸른 지구를 위한 '푸르깅' 행사 진행\"",
+    "description": "이번에는 롯데마트 및 슈퍼 임직원, 그리고 일반 시민들을 대상으로 참가 범위를 확대해 플로깅 행사를... 폐플라스틱 장난감을 업사이클링해 재생플라스틱 원료로 만들어진 교육 재료로 재탄생시킬 예정이다....",
+    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=280881",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
   }
 ]

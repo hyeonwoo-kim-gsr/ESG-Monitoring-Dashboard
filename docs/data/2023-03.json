@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2023-03-31",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "롯데그룹 계열사 ESG경영에 속도, 세븐일레븐 롯데제과 롯데케미칼 참여",
+    "description": "<롯데지주> 롯데그룹은 ESG 경영 기조를 강화하며 2040년 탄소중립을 달성하기 위해 모든 계열사에서 단계적 전략을 수립하고 이를 실천하고 있다고 설명했다. 세븐일레븐은 21일부터 폐플라스틱 분해 기술을 보유하고...",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=310861",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-31",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, '순천만국제정원박람회' 성공 개최 지원",
+    "description": "협약에 따라 양 기관은 2023 순천만국제정원박람회의 성공적인 개최, GS리테일의 ESG 경영 등에... 정원박람회 개막일인 4월 1일에 맞춰 GS홈쇼핑에서 박람회 일정을 포함한 '순천·여수 1박2일 여행상품'을 방송하는 것....",
+    "link": "https://www.polinews.co.kr/news/articleView.html?idxno=606259",
+    "related_count": 23,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-03-30",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "\"식약처, '안식향산 검출' 이마트 중국산 카스테라 전수조사 해야\"",
+    "description": "이마트 노브랜드 매장과 온라인 쇼핑몰에서 판매되던 중국산 '미니 카스테라' 제품에서 사용이 금지된... 대한 과징금 부여, 영업정지 등 엄중한 처벌을 통해 다시는 이와 같은 문제가 발생하지 않도록 엄격한 조치를...",
+    "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=57725",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2023-03-30",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑, 전문가 고용 및 식품안전등급제로 식품 품질 관리 전문성 ...",
+    "description": "롯데홈쇼핑은 연간 500회 이상의 식품 품질 점검을 통해 고객 불만과 품질 사고를 최소화하기 위해 노력하고 있다. 또한, 자체 빅데이터 분석으로 기상 데이터를 예측해 식품 안전 관리에 활용하고 있다. 실제로 지난해...",
+    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=1650027",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-03-30",
+    "company": "현대홈쇼핑",
+    "sentiment": "NEGATIVE",
+    "title": "방심위, 현대홈쇼핑 '쇼호스트 욕설' 방송에 법정 제재",
+    "description": "징계', '과징금'으로 구분된다. 법정 제재부터는 방송사 재허가·재승인 시 감점 사유가 된다. 광고 소위의 제재 결정은 전체회의에 상정돼 최종 확정된다. 이날 의견진술에 참석한 현대홈쇼핑 관계자는 \"경영진이...",
+    "link": "http://www.koreastocknews.com/news/articleView.html?idxno=80537",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-03-30",
+    "company": "신세계백화점",
+    "sentiment": "POSITIVE",
+    "title": "신세계백화점, 폐지 재사용 친환경 쇼핑백·포장지 도입",
+    "description": "▲ 신세계백화점,친환경,플라스틱,비닐봉투,폐지 신세계백화점이 다음달부터 폐지를 재활용한 쇼핑백과... 아니라 대중소기업과의 상생활동에도 앞장서며 지속가능한 경영에 앞장설 것”이라고 말했다. < 문화경제 >",
+    "link": "https://weekly.cnbnews.com/news/article.html?no=149641",
+    "related_count": 9,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-28",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF리테일 이건준 \"CU 차별화 상품 발굴…고유 온라인 생태계 구축\"",
+    "description": "지난해 BGF리테일은 '다우존스 지속가능경영지수(DJSI)' 코리아지수에 편입됐다. 또 미아 예방 신고 시스템 '아이CU', 국가 재난 구호 프로그램 'BGF브릿지', 팬데믹 상황에서의 자가검사키트 판매 등에 나서고 있다. 한편...",
+    "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=227769",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2023-03-28",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "\"박스 테이프 떼지 마세요\" 현대홈쇼핑, '100% 재활용' 종이테이프 도입",
+    "description": "뉴데일리 조현우 기자 = 현대홈쇼핑이 100% 재활용이 가능한 친환경 종이테이프를 도입한다고 28일 밝혔다.... 롯데홈쇼핑은 2019년부터 친환경 비닐 포장재를 도입했다. 포장재에 사용된 바이오매스 합성수지는 생산...",
+    "link": "https://biz.newdaily.co.kr/site/data/html/2023/03/28/2023032800087.html",
+    "related_count": 41,
+    "event_type": "ENVIRONMENT_ACTION"
+  }
+]
