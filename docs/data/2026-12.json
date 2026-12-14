@@ -682,5 +682,59 @@
     "description": "▲ ㈜아라리오가 운영하는 신세계백화점 천안아산점이 초록우산 어린이재단 충남지역본부와 함께 제15회... 후원금 2480만 8000원은 임직원 기부금에 회사가 같은 금액을 보태는 매칭 방식으로 조성됐다. 초록우산이 각...",
     "link": "http://www.cctimes.kr/news/articleView.html?idxno=941788",
     "related_count": 1
+  },
+  {
+    "date": "2026-12-13",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, 글로벌 기후변화 평가서 국내 편의점 업계 최고 등급",
+    "description": "GS리테일은 ESG위원회와 환경경영평가위원회를 중심으로 기후변화 대응 전략과 이행 성과를 관리하고 있다. 전 임원의 핵심성과지표(KPI)에도 ESG 평가지표를 5% 이상 반영하고 있다. 2030년까지 2022년 대비 직·간접...",
+    "link": "https://n.news.naver.com/mnews/article/031/0001083539?sid=101",
+    "related_count": 6
+  },
+  {
+    "date": "2026-12-13",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, 기후변화 대응 성과 인정…2년 연속 '리더십' 등급",
+    "description": "곽창헌 GS리테일 지속가능경영부문장은 \"앞으로도 유통 가치사슬 전반의 탄소배출 관리체계를 고도화하고 협력사와 함께 지속가능한 유통 생태계를 조성하는 등 ESG 경영을 강화해 나갈 것\"이라고 말했다.",
+    "link": "https://n.news.naver.com/mnews/article/014/0005618242?sid=101",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-13",
+    "company": "이마트",
+    "sentiment": "UNCERTAIN",
+    "title": "이마트 마산점, 마산합포구에 김장김치 230박스 기탁",
+    "description": "이마트 마산점은 2014년부터 마산합포구와 「희망나눔 프로젝트」 협약을 체결하고, 저소득 아동 공부방 조성을 비롯해 여름 냉방용품, 명절 식료품, 김장김치 지원 등 다양한 사회공헌 활동을 이어오고 있다. 특히...",
+    "link": "https://www.newsgn.com/news/articleView.html?idxno=591527",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-13",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "이마트 롯데마트 대형마트 휴무일 장보기 전 확인",
+    "description": "이마트 제공 12월 두 번째 일요일인 13일 이마트, 롯데마트 등 대부분의 대형마트가 문을 닫는다.... 이 외에도 '팩 딸기' 전 품목에 대해 2개 이상 구매 시 팩당 3000원, '상생 단감'은 2봉 이상 구매 시 봉당 1000원 할인...",
+    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086602",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-11",
+    "company": "롯데홈쇼핑",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데홈쇼핑, 가족친화기업 인증 11년 연속 유지…대통령 표창 수상",
+    "description": "'상생일자리' 사업을 통해 경력단절 여성에게 홈쇼핑 직무교육과 유통 현장 실습 기회를 제공하고 파트너사 채용을 연계했다. 롯데홈쇼핑에 따르면 교육 이수자 가운데 70% 이상이 취업했다. 일·가정 양립을 위한 제도는...",
+    "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216188",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-11",
+    "company": "신세계백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "신세계백화점 천안아산점, 15년 이어온 '산타원정대'의 진심",
+    "description": "［중부매일 송문용 기자］ 충남 천안·아산 지역의 대표 유통·문화 향토기업인 ㈜아라리오(신세계백화점... 후원금 조성 과정에서도 노사가 함께하는 지속가능한 ESG 나눔 문화가 빛났다. 올해 마련된 총 2천480만 8천원의...",
+    "link": "https://www.jbnews.com/news/articleView.html?idxno=1518173",
+    "related_count": 1
   }
 ]
