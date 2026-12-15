@@ -46,7 +46,7 @@
     "title": "방심위, 현대홈쇼핑 '쇼호스트 욕설' 방송에 법정 제재",
     "description": "징계', '과징금'으로 구분된다. 법정 제재부터는 방송사 재허가·재승인 시 감점 사유가 된다. 광고 소위의 제재 결정은 전체회의에 상정돼 최종 확정된다. 이날 의견진술에 참석한 현대홈쇼핑 관계자는 \"경영진이...",
     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=80537",
-    "related_count": 1,
+    "related_count": 3,
     "event_type": "LEGAL_SANCTION"
   },
   {
@@ -66,7 +66,7 @@
     "title": "BGF리테일 이건준 \"CU 차별화 상품 발굴…고유 온라인 생태계 구축\"",
     "description": "지난해 BGF리테일은 '다우존스 지속가능경영지수(DJSI)' 코리아지수에 편입됐다. 또 미아 예방 신고 시스템 '아이CU', 국가 재난 구호 프로그램 'BGF브릿지', 팬데믹 상황에서의 자가검사키트 판매 등에 나서고 있다. 한편...",
     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=227769",
-    "related_count": 1,
+    "related_count": 2,
     "event_type": "GOVERNANCE_IMPROVE"
   },
   {
@@ -76,7 +76,37 @@
     "title": "\"박스 테이프 떼지 마세요\" 현대홈쇼핑, '100% 재활용' 종이테이프 도입",
     "description": "뉴데일리 조현우 기자 = 현대홈쇼핑이 100% 재활용이 가능한 친환경 종이테이프를 도입한다고 28일 밝혔다.... 롯데홈쇼핑은 2019년부터 친환경 비닐 포장재를 도입했다. 포장재에 사용된 바이오매스 합성수지는 생산...",
     "link": "https://biz.newdaily.co.kr/site/data/html/2023/03/28/2023032800087.html",
-    "related_count": 41,
+    "related_count": 43,
     "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-28",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑 \"고객님, 옷장 속 잠든 옷 가지러 갑니다\"",
+    "description": "현대홈쇼핑은 고객 기부 물량에 셔츠, 니트 등 현대홈쇼핑 자체 브랜드(PB) 및 직매입 새 상품 의류를 추가해 총 5만벌을 현지에 보낼 계획이다. 앞서 현대홈쇼핑은 유통업계 최초 아이스팩 재활용 캠페인으로 2019년...",
+    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=277885",
+    "related_count": 2,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-03-28",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, 친환경 경영 가속…업계 최초 친환경 종이테이프 도입",
+    "description": "현대홈쇼핑은 100% 재활용이 가능한 친환경 종이테이프를 업계 최초로 도입한다고 28일 밝혔다. 기존 종이테이프는 접착제가 물에 녹지 않아 재활용이 불가능해 일반 폐기물로 분류됐다. 현대홈쇼핑이 도입하는...",
+    "link": "https://www.etnews.com/20230328000028",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-28",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, 5기 윤리위원회 가동",
+    "description": "현대홈쇼핑은 불공정거래행위를 체계적으로 관리·방지하기 위해 지난 2015년부터 윤리위원회를 운영하고 있으며, 이날 위촉식을 기점으로 5기 위원회를 가동한다. 위원회는 공정거래 분야 법률가 등 홈쇼핑 사업 관련...",
+    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=277998",
+    "related_count": 18,
+    "event_type": "GOVERNANCE_IMPROVE"
   }
 ]
