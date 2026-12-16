@@ -561,5 +561,15 @@
     "link": "http://www.newsis.com/view/?id=NISX20230401_0002250087&cID=10899&pID=10800",
     "related_count": 4,
     "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-04-03",
+    "company": "현대홈쇼핑",
+    "sentiment": "NEGATIVE",
+    "title": "‘생방 중 욕설’ 정윤정, 현대홈쇼핑서 영구 퇴출",
+    "description": "현대홈쇼핑이 최근 생방송 중 욕설을 내뱉어 물의를 일으킨 쇼호스트 정윤정 씨를 영구 퇴출하기로 했다. 3일... 지상파·보도·종편·홈쇼핑PP 등이 과징금이나 법정제재를 받으면 방송통신위원회가 매년 수행하는...",
+    "link": "https://www.donga.com/news/Society/article/all/20230403/118663113/2",
+    "related_count": 1,
+    "event_type": "CONTROVERSY"
   }
 ]

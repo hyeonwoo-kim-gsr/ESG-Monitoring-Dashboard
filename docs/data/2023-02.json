@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2023-02-28",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "'갑질 늪' 빠진 GS리테일···ESG 경영 노력 '물거품' 위기",
+    "description": "편의점 지에스이십오(GS25)와 기업형 슈퍼마켓(SSM) GS더프레시, 티브이(TV)홈쇼핑 GS숍을 운영하는 GS리테일의 '갑질'에 대한 뒷말이 무성하다. 공정거래위원회로부터 하도급법·대규모 유통법 위반 행위로 연이어 과징금...",
+    "link": "http://www.seoulfn.com/news/articleView.html?idxno=480831",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-02-28",
+    "company": "이마트에브리데이",
+    "sentiment": "POSITIVE",
+    "title": "이마트에브리데이, 119안전센터에 후원금 전달",
+    "description": "한편, 이마트에브리데이는 지난 2018년부터 대한소방공제회에 '소방공무원 공무상 재해 입증지원 사업' 기금 총 1억4500만원을 기부했다. 소방공무원들이 공무상 재해 발병 경위 및 근무환경 역학조사를 수행하고 역학...",
+    "link": "http://www.fnnews.com/news/202302281343285712",
+    "related_count": 6,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-02-28",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "롯데백화점, 개인정보유출 발생...백화점 책임은 없다?",
+    "description": "해당백화점은 개인정보보호 관리 소홀과 유출'에 대한 백화점 책임이 없다고 주장해 논란이 일고 있다. 제보자A씨는 2원 중순, 모르는 휴대전화 번호로 온 전화를 받았다. 전화를 건 곳은 을지로입구에 있는 롯데백화점에...",
+    "link": "https://www.kmaeil.com/news/articleView.html?idxno=388349",
+    "related_count": 1,
+    "event_type": "DATA_BREACH"
+  },
+  {
+    "date": "2023-02-27",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "검찰, 222억 부당 수취 '하도급 갑질' GS리테일 수사 착수",
+    "description": "▲ GS리테일 CI (사진=GS리테일 제공) 검찰이 과도한 판촉비를 요구하는 등 하도급 갑질 의혹을 받는 GS리테일에 대한 수사에 착수했다. 서울중앙지검 공정거래조사부는 최근 공정거래위원회가 GS리테일을 하도급법...",
+    "link": "https://mdtoday.co.kr/news/view/1065588075905613",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-02-24",
+    "company": "이마트에브리데이",
+    "sentiment": "POSITIVE",
+    "title": "이마트에브리데이 ‘지역농가·소비자’ 상생 프로젝트… 고품질 농산물...",
+    "description": "최근 양파 가격이 급등하면서 소비자 부담이 가중되는 가운데, 이마트에브리데이의 상생 프로젝트가 장바구니 물가를 경감시켜줄 것으로 기대된다. 이마트에브리데이는 슈퍼마켓 업태의 본질적 경쟁력인 고품질의...",
+    "link": "https://www.donga.com/news/Economy/article/all/20230224/118054275/1",
+    "related_count": 3,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-02-23",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일 PB업체 과도한 판촉비 요구 '갑질' 의혹 … 검찰 수사 착수",
+    "description": "등의 갑질을 했다는 고발을 받고 수사에 돌입했다. 중소벤처기업부는 GS리테일이 신선식품 수급사업자에게 PB 상품 제조를 위탁하며 판촉비 등으로 222억원가량의 부당한 이익을 요구했다고 판단해 지난 9일...",
+    "link": "http://www.safetimes.co.kr/news/articleView.html?idxno=201572",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  }
+]
