@@ -58,5 +58,15 @@
     "link": "http://www.safetimes.co.kr/news/articleView.html?idxno=201572",
     "related_count": 1,
     "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-02-23",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "이마트에브리, '못난이 양파' 80t 반값 할인 판매",
+    "description": "이마트에브리데이는 지역 농가 판로 고민 해결을 위한 ‘상생농장 농가살리기 프로젝트’ 일환으로 23일부터 28일까지 경상북도 군위군에서 재배된 ‘못난이 양파(3kg)’를 기존 상급품 대비 50% 가량 저렴한 4980원에...",
+    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01607206635513472",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
   }
 ]

@@ -406,7 +406,7 @@
     "title": "세븐일레븐, 플라스틱 활용한 도시락용기 개발... ESG경영 확대",
     "description": "도입은 세븐일레븐과 롯데제과, 롯데중앙연구소, 롯데케미칼 등 롯데그룹 계열사와 파트너사 간 오랜 ESG 협업 프로젝트를 통해 탄생하였으며, 이러한 폐플라스틱 열분해 처리 기술은 순환경제 및 탄소중립 실현을...",
     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=276514",
-    "related_count": 25,
+    "related_count": 26,
     "event_type": "ENVIRONMENT_ACTION"
   },
   {
@@ -428,5 +428,115 @@
     "link": "http://www.newspim.com/news/view/20230303000823",
     "related_count": 3,
     "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-03-13",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "지역 유일 롯데백화점 전주점, 작년 매출 3천억인데 지역환원 '쥐꼬리'",
+    "description": "2%)을 달성한 업체는 에브리데이(2.596%)와 롯데마트 전주·송천점(0.238%) 등 두 곳뿐이었다. 이마트는 전주... 이는 2015년 9월 롯데그룹이 전북지역에서 상생을 위한 사회공헌 활동을 확대하겠다는 말과도 상반된다. 당시...",
+    "link": "http://www.newsis.com/view/?id=NISX20230306_0002215779&cID=10808&pID=10800",
+    "related_count": 1,
+    "event_type": "CONTROVERSY"
+  },
+  {
+    "date": "2023-03-12",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 친환경도시락 용기 개발 … 편의점 도시락 품질 혁신",
+    "description": "이번에 세븐일레븐이 도입하는 착한 도시락 용기는 화학적 방식으로 재활용된 열분해유 플라스틱 원료인 'C-rPP(Chemical Recycled PP)'를 일반 PP와 블렌딩하여 사용한 것으로, 식품 용기에 사용하는 것은 편의점 업계 뿐...",
+    "link": "http://moneys.mt.co.kr/news/mwView.php?no=2023030915155928399",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-12",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "인테리어부터 상품구성까지 ‘친환경 편의점’…세븐일레븐 푸드드림 ...",
+    "description": "근무자 유니폼도 페트병을 재활용한 원사로 만들었다. 건강 먹거리 상품 구성도 늘렸다. 대체육 등 다양한 비건 상품을 도입하고, 닭가슴살 단백질 음료 등 건강 관련 제품 구성도 확대했다. 이윤호 세븐일레븐...",
+    "link": "https://news.kmib.co.kr/article/view.asp?arcid=0018043970&code=61141111&cp=nv",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-12",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "미니스톱 '푸드드림' 전환 지속...세븐일레븐, 버전 업 모델 '푸드드림...",
+    "description": "편의점 미래 가치를 담은 세븐일레븐의 차별화 플랫폼 '푸드드림'이 건강과 친환경을 더해 '푸드드림 2.0... 또 점포 근무자 유니폼도 페트병 재활용 리사이클 원사를 활용한 친환경 유니폼을 적용했다. 푸드드림 에코...",
+    "link": "https://www.socialvalue.kr/news/view/1065578651012668",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-12",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "미래형 편의점 플랫폼의 진화.... 세븐일레븐, 먹거리에 친환경 가치 더...",
+    "description": "세븐일레븐의 차별화 플랫폼 '푸드드림'이 건강과 친환경을 더해 '푸드드림2.0' 모델로 새롭게 진화했다.... 또 점포 근무자 유니폼도 PET병 재활용 리사이클 원사를 활용한 친환경 유니폼을 적용했다. 푸드드림ECO 매장은...",
+    "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=33304",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-09",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "[200대 기업 업종별 ESG평가 ④물류] 이마트, A+등급 1위 등극… 포스코...",
+    "description": "코웨이, BGF리테일, GS리테일 등은 A(우수) 등급을, HMM과 휠라홀딩스, 아시아나항공은 B+(양호) 등급을... 환경 부문 △'전략 및 공시' 분야의 지속가능경영 정보공시, 지속가능경영보고서 충실도 △'관리' 분야의...",
+    "link": "http://www.sporbiz.co.kr/news/articleView.html?idxno=646004",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2023-03-08",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 도시락에 '열분해유 플라스틱' 첫 적용",
+    "description": "열분해유 플라스틱 도입은 세븐일레븐과 롯데제과·롯데중앙연구소·롯데케미칼 등 롯데그룹 계열사와 파트너사 간 오랜 ESG(환경·사회·지배구조) 협업 프로젝트를 통해 탄생했다는 게 회사 측 설명이다. 폐플라스틱...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2035220",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-08",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "‘도시락 용기’도 폐플라스틱 재활용…세븐일레븐 첫 적용",
+    "description": "세븐일레븐은 편의점업계 최초로 폐플라스틱 열분해유를 원료로 한 도시락 용기를 개발했다고 8일 밝혔다. 열분해유는 플라스틱에서 추출하는 재생 연료다. 버려지는 플라스틱 용기에서 폴리프로필렌(PP)을 열분해한 뒤...",
+    "link": "http://news.heraldcorp.com/view.php?ud=20230308000207",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-03-07",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "이마트24, 가맹점주와 소통의 장 '딜리셔스 페스티벌' 개최",
+    "description": "또 IT서비스관에서는 가맹점 운영 효율성을 향상시킬 수 있는 AI(인공지능) 기반 점포 운영 시스템 및 PDA(개인정보단말기), 무인출입인증기, 3D 매장 등을 체험해 볼 수 있다. 이마트24는 올해 집밥·홈술·헬시플레저 등...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2035158",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-03-06",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "[유통가 레이더] \"우수 로컬상품 이마트에서 만나요\"... 이마트, 소상공...",
+    "description": "이마트가 중소벤처기업부, 소상공인시장진흥공단과 손잡고 '우수 로컬상품 팝업스토어'를 선보입니다. 3월... 녹색인증제도는 탄소중립, 녹색성장 기본법에 의거해 유망한 녹색기술을 인증하고 지원하는 제도다....",
+    "link": "http://www.greened.kr/news/articleView.html?idxno=301455",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-03-06",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "중소기업 울리는 GS리테일, 판촉비·장려금 부당 수취로 검찰 수사…빛...",
+    "description": "주도하는 ESG경영과 다소 거리감 있는 행보를 보이고 있다. 성과장려금·판촉비로 222억 부당 수취…중기부... 앞서 공정거래위원회는 지난 1월 GS홈쇼핑을 운영하는 GS리테일의 대규모유통업법 위반 행위에 대해...",
+    "link": "https://thepublic.kr/news/view/1065589750544781",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
   }
 ]
