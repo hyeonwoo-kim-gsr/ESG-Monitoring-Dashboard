@@ -1,5 +1,25 @@
 [
   {
+    "id": "PRC_4ED2CC96C0CD4AFDA5F9014D816C3A",
+    "category": "SOC_CONTRIB",
+    "reason": "기부식품등 사업자의 손해보험 가입 의무에 대한 보상한도액 기준 설정 및 일괄 가입 근거 등이 마련되어 유통기업의 기부식품 관련 비용 및 운영 의무에 직접 영향이 있음.",
+    "background": "현행법은 기부식품등 사업자에게 손해보험 가입을 의무화하고 있으나 보상한도액 기준이 없고, 보험회사의 계약 체결 거부를 제한하거나 보험금 청구권을 보호하는 규정을 두고 있지 않음.",
+    "summary": "손해보험 보상한도액 설정 / 전국기부식품등지원센터 일괄 가입 근거 마련 / 보험계약 거부 제한 및 보험금 청구권 보호 / 미가입 사업자 시정명령 근거 신설",
+    "transfer_date": "",
+    "promulgation_date": "",
+    "promulgation_no": "",
+    "bill_no": "2223964",
+    "name": "식품등 기부 활성화에 관한 법률 일부개정법률안",
+    "committee": "",
+    "proposer": "서영석의원 등 10인",
+    "age": "22",
+    "receipt_date": "2026-12-15",
+    "plenary_date": "",
+    "plenary_result": "",
+    "link": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_4ED2CC96C0CD4AFDA5F9014D816C3A",
+    "stage": "접수"
+  },
+  {
     "id": "PRC_009B3185FF034C23ADA1C607F97B4D",
     "category": "ENV_REG",
     "reason": "판매업자로서 PB 상품 및 취급 제품의 친환경설계 기준, 환경성 정보 표시 및 준수 의무가 발생하여 직접 영향이 큼",
