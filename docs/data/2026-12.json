@@ -1077,7 +1077,7 @@
     "title": "CJ온스타일, 커머스 역량으로 자립준비청년 지원…상품 기획부터 판매까...",
     "description": "브랜드 제품을 기반으로 청년들이 CJ온스타일 사회공헌 캐릭터 '온또'를 활용한 패키지 디자인과 관련 굿즈를 직접 기획했다. 완성된 상품은 라이브 방송을 통해 소비자와 만났다. 청년들은 방송에 직접 출연해 상품...",
     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065606916509060",
-    "related_count": 4
+    "related_count": 2
   },
   {
     "date": "2026-12-16",
@@ -1122,7 +1122,7 @@
     "title": "세븐일레븐 경영주 봉사단, 돈의동 쪽방촌에 1300만원 상당 물품 후원",
     "description": "세븐일레븐 경영주 봉사단은 2014년 출범한 이후 13년 동안 지역사회 취약계층을 위한 봉사활동을 이어오고... 다양한 사회공헌 활동을 펼쳐왔다. 2023년부터는 서울역 쪽방촌 주민들에게 택배를 통해 식료품을 전달하는...",
     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93914",
-    "related_count": 4
+    "related_count": 2
   },
   {
     "date": "2026-12-17",
@@ -1149,6 +1149,69 @@
     "title": "CJ온스타일, '라방'으로 청년사장 첫 시장 진출 지원…배우 기은세·피프...",
     "description": "온그리디언츠는 베스트셀러 제품을 제공했고, 청년들은 CJ온스타일의 사회공헌 캐릭터 '온또'를 활용해 새로운 패키지와 굿즈를 만들어냈다. 온또는 서울웹툰애니메이션고등학교 학생들이 출품해 수상한 캐릭터다....",
     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155394",
+    "related_count": 2
+  },
+  {
+    "date": "2026-12-17",
+    "company": "GS리테일",
+    "sentiment": "UNCERTAIN",
+    "title": "[민주 유통가] 청호나이스·세라젬·GS리테일",
+    "description": "세라젬은 올해 취약계층의 건강관리와 자립 지원 및 해외 교육 환경 개선 등 다양한 사회공헌 활동을... GS리테일은 통합 모바일 앱 우리동네GS 이용 고객들의 특별한 소비 기록을 조명하는 연말 시상식 2026 명예의...",
+    "link": "http://www.iminju.net/news/articleView.html?idxno=174267",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-18",
+    "company": "이마트",
+    "sentiment": "UNCERTAIN",
+    "title": "포항스틸러스-이마트, 15년째 지역사회에 온기 전하는 ‘희망나눔’ 실...",
+    "description": "이번 나눔은 포항스틸러스와 포항 이마트가 2011년부터 공동으로 추진해 온 사회공헌활동의 하나다. 양측은 포항스틸러스의 K리그1 경기 득점마다 백미 6포를 적립해 지역사회에 기부하는 방식으로 캠페인을 이어오고...",
+    "link": "https://n.news.naver.com/mnews/article/002/0002471097?sid=102",
     "related_count": 3
+  },
+  {
+    "date": "2026-12-18",
+    "company": "이마트",
+    "sentiment": "UNCERTAIN",
+    "title": "'한 골 터질 때마다 쌀 6포씩' 포항, 이마트와 15년째 따뜻한 동행...지...",
+    "description": "포항스틸러스는 17일 포항시 만나의집에서 포항 이마트와 함께 '희망나눔 쌀 전달식'을 열고 10kg짜리 백미 150포를 기부했다. 포항스틸러스와 포항 이마트가 15년째 이어오고 있는 아름다운 동행이다. 양측은 지난...",
+    "link": "https://m.sports.naver.com/kfootball/article/109/0005654957",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-18",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "[단독]광주월드컵경기장 롯데마트·아울렛 5년 더 영업한다",
+    "description": "1%(4192명)가 판매시설을 유지하면서 5년간 대부하되 기존 종사자 고용 안정과 소상공인 상생 등의 특약을 부과하는 방안을 선택했다. 현재 롯데마트와 롯데아울렛에는 180여 개 업체가 입점해 1000여 명의 종사자가...",
+    "link": "http://www.gjdream.com/news/articleView.html?idxno=675248",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-17",
+    "company": "롯데홈쇼핑",
+    "sentiment": "UNCERTAIN",
+    "title": "[Weekly 쇼핑] 쿠팡·홈앤쇼핑·NS홈쇼핑·롯데홈쇼핑·SSG닷컴",
+    "description": "한 해를 마무리하는 12월 중순, 이번 주 쇼핑업계는 소상공인 상생부터 단독 상품 개발, 방송 신뢰도 높이기... ■ 롯데홈쇼핑, 올해의 '흥행 브랜드' 총출동 연말 특집전 롯데홈쇼핑이 올해 고객이 가장 많이 찾은 패션...",
+    "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822281",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-17",
+    "company": "CJ온스타일",
+    "sentiment": "UNCERTAIN",
+    "title": "상품 기획부터 판매까지···CJ온스타일, 자립준비청년 돕는다",
+    "description": "참여 청년들은 온그리디언츠가 제공한 상품에 CJ온스타일의 사회공헌 캐릭터 '온또'를 활용한 패키지와 굿즈를 더했다. 완성된 상품은 '더블 광채 코팅 기획세트'와 '비우고 채우는 화잘먹 광채세트' 등 2종이다....",
+    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505828",
+    "related_count": 3
+  },
+  {
+    "date": "2026-12-18",
+    "company": "롯데백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데백화점, 고령 보훈 가구에 구강건강 증진 용품 증정",
+    "description": "롯데백화점은 다양한 사회공헌활동을 이어오고 있다. 지난 10월 국가보훈부와 일상 속 보훈문화 조성·확산을 위한 업무협약을 맺었다. 6월에는 군 장병과 가족을 위한 커뮤니티 '아너스 클럽'을 대구권 4개 점포로 확대해...",
+    "link": "https://n.news.naver.com/mnews/article/030/0003498487?sid=101",
+    "related_count": 5
   }
 ]
