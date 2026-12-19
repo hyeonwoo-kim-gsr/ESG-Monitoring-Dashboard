@@ -1086,7 +1086,7 @@
     "title": "CJ온스타일, '라방' 역량 살려 '청년 사장' 키운다",
     "description": "청년들은 온그리디언츠의 베스트셀러 제품을 기반으로 CJ온스타일의 사회공헌 캐릭터 '온또'를 활용한 상품 패키지와 굿즈를 직접 기획·개발했다. 이를 통해 '더블 광채 코팅 기획세트'와 '비우고 채우는 화잘먹...",
     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220570",
-    "related_count": 1
+    "related_count": 2
   },
   {
     "date": "2026-12-16",
@@ -1167,7 +1167,7 @@
     "title": "포항스틸러스-이마트, 15년째 지역사회에 온기 전하는 ‘희망나눔’ 실...",
     "description": "이번 나눔은 포항스틸러스와 포항 이마트가 2011년부터 공동으로 추진해 온 사회공헌활동의 하나다. 양측은 포항스틸러스의 K리그1 경기 득점마다 백미 6포를 적립해 지역사회에 기부하는 방식으로 캠페인을 이어오고...",
     "link": "https://n.news.naver.com/mnews/article/002/0002471097?sid=102",
-    "related_count": 3
+    "related_count": 1
   },
   {
     "date": "2026-12-18",
@@ -1213,5 +1213,32 @@
     "description": "롯데백화점은 다양한 사회공헌활동을 이어오고 있다. 지난 10월 국가보훈부와 일상 속 보훈문화 조성·확산을 위한 업무협약을 맺었다. 6월에는 군 장병과 가족을 위한 커뮤니티 '아너스 클럽'을 대구권 4개 점포로 확대해...",
     "link": "https://n.news.naver.com/mnews/article/030/0003498487?sid=101",
     "related_count": 5
+  },
+  {
+    "date": "2026-12-19",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "삼전복지관·롯데마트, 취약계층 250가구에 겨울나기 지원",
+    "description": "'2026 롯데마트 임직원과 함께하는 끝전기부 나눔행사' 참석자들이 단체 기념촬영을 하고 있다. [사진제공=삼전종합사회복지관] 삼전종합사회복지관 관계자는 \"임직원들이 직접 어르신들과 시간을 보내고 가정까지 방문해...",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787017",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-18",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[TOP's Pick] [유통] 현대지에프홀딩스, 현대홈쇼핑지주 흡수합병…지배...",
+    "description": "사업회사로 전환된 현대홈쇼핑의 경우 중간지주회사로서의 역할을 해소하며 홈쇼핑 본업에 집중할 수 있는 경영 체계를 구축. ◆ KGC, 가맹점사업자와 상생협력 협약 체결 KGC가 정관장 가맹점사업자협회(이하 정가협)와...",
+    "link": "https://www.topdaily.kr/articles/113534",
+    "related_count": 6
+  },
+  {
+    "date": "2026-12-18",
+    "company": "롯데백화점",
+    "sentiment": "POSITIVE",
+    "title": "롯데백화점, 고령 보훈 가정 645가구에 구강건강 관리 키트 전달",
+    "description": "롯데백화점은 호국보훈 사회공헌(CSR) 활동의 일환으로 지난 17일 서울 강서구 가양동 일대에서 서울지방보훈청과 함께 고령 보훈 가정을 위한 '구강건강 증진 용품' 전달식을 진행했다고 18일 밝혔다. 이번 지원은 롯데...",
+    "link": "http://www.finomy.com/news/articleView.html?idxno=270490",
+    "related_count": 2
   }
 ]
