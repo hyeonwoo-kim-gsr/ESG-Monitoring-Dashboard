@@ -1230,7 +1230,7 @@
     "title": "[TOP's Pick] [유통] 현대지에프홀딩스, 현대홈쇼핑지주 흡수합병…지배...",
     "description": "사업회사로 전환된 현대홈쇼핑의 경우 중간지주회사로서의 역할을 해소하며 홈쇼핑 본업에 집중할 수 있는 경영 체계를 구축. ◆ KGC, 가맹점사업자와 상생협력 협약 체결 KGC가 정관장 가맹점사업자협회(이하 정가협)와...",
     "link": "https://www.topdaily.kr/articles/113534",
-    "related_count": 5
+    "related_count": 4
   },
   {
     "date": "2026-12-18",
@@ -1248,7 +1248,7 @@
     "title": "월급 자투리 모아 이웃에 온기…롯데마트, 16년째 '끝전기부'",
     "description": "롯데마트는 앞으로도 임직원이 직접 참여하는 사회공헌 활동을 통해 지역사회 취약계층에 대한 지원을 이어갈 계획이다. 한편 롯데마트·슈퍼는 지난달 14일 시민과 임직원 등 3000명이 참여한 기부 러닝 행사 '통큰런...",
     "link": "https://n.news.naver.com/mnews/article/003/0014394283?sid=101",
-    "related_count": 3
+    "related_count": 2
   },
   {
     "date": "2026-12-20",
@@ -1266,7 +1266,7 @@
     "title": "롯데마트, 송파구서 ‘끝전기부금 나눔 행사’ 진행",
     "description": "롯데마트는 이번 행사로 임직원 기부금을 취약계층에 환원한 데 이어 앞으로도 임직원과 함께하는 다양한 상생 활동을 진행해 지역사회에 실질적인 도움을 줄 수 있는 ESG 경영을 이어갈 계획이다. 서울시 송파구에...",
     "link": "https://www.seoultimes.news/news/article.html?no=2000103762",
-    "related_count": 3
+    "related_count": 4
   },
   {
     "date": "2026-12-18",
@@ -1275,6 +1275,60 @@
     "title": "롯데백화점, 고령 보훈가정에 구강건강 키트 지원",
     "description": "뉴스저널리즘 최대성 기자 = 롯데백화점이 구강질환과 치아 결손으로 어려움을 겪는 고령 국가유공자 및... 호국보훈의 의미를 되새기고 지역사회와 상생하는 진정성 있는 사회공헌 활동을 이어갈 것\"이라고 말했다.",
     "link": "https://www.ngetnews.com/news/articleView.html?idxno=557247",
-    "related_count": 2
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-21",
+    "company": "GS리테일",
+    "sentiment": "UNCERTAIN",
+    "title": "GS리테일, 시니어 도보배달 30만 건 돌파…지역 일자리 모델 확대",
+    "description": "전진혁 GS리테일 O4O부문장은 \"시니어 우친은 시니어에게는 유연한 일자리를 제공하고 지역사회의... 특히 협력 지역의 도보배달에서 시니어 참여 비중이 확대된 것은 해당 사업이 사회공헌을 넘어 실제 생활물류...",
+    "link": "http://www.kdfnews.com/news/articleView.html?idxno=192529",
+    "related_count": 4
+  },
+  {
+    "date": "2026-12-21",
+    "company": "BGF",
+    "sentiment": "UNCERTAIN",
+    "title": "[희망기획:1인가구 800만시대: 더불어사는 사회가 答이다-기업편⑮] BGF ...",
+    "description": "BGF리테일의 사회공헌은 재난 구호 분야에서도 이어진다. 대표적인 활동이 재난 예방·구호 프로그램인 'BGF브릿지'다. 전국 CU 점포와 물류망, 이동형 편의점 등을 활용해 재난 현장에 필요한 물품을 지원하는 사업이다....",
+    "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526714",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-21",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데마트 제타, 올해 마지막 ‘월간제타’… 연말 장보기 최대 반값 할...",
+    "description": "‘임직원 끝전기부’는 롯데마트가 2010년부터 이어오고 있는 사회공헌 활동으로, 임직원이 매월 급여 중 1000원 미만의 금액을 기부하면 회사가 동일한 금액을 더하는 ‘매칭 그랜트(Matching Grant)’ 방식으로...",
+    "link": "https://www.viva100.com/article/20261221500040",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-20",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데마트, 임직원 급여 끝전 모아 이웃에 따뜻한 겨울 선물",
+    "description": "롯데마트는 앞으로도 임직원과 함께하는 다양한 상생 활동을 진행함으로써 지역사회에 실질적인 도움을 줄 수 있는 ESG 경영을 이어갈 계획이다. 차우철 롯데마트 대표는 “임직원들이 한마음으로 모은 작은 정성이...",
+    "link": "http://www.segyebiz.com/newsView/20261220508820?OutUrl=naver",
+    "related_count": 4
+  },
+  {
+    "date": "2026-12-20",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "임직원 월급 끝전 모아 취약계층 지원…롯데마트, 250가구에 온정",
+    "description": "롯데마트는 지난 2010년부터 임직원들이 매월 급여 중 1000원 미만의 금액을 기부하면 회사가 동일한 금액을 더하는 '매칭 그랜트' 방식의 사회공헌 사업을 운영하고 있다. 이번 행사에서는 올해 조성한 기부금을 활용해...",
+    "link": "https://n.news.naver.com/mnews/article/014/0005621852?sid=101",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-21",
+    "company": "현대홈쇼핑",
+    "sentiment": "UNCERTAIN",
+    "title": "현대홈쇼핑, AI로 판 흔든다...쇼호스트도 카메라도 없다",
+    "description": "임현태 현대홈쇼핑 채널전략디비전 부문장은 \"중소 협력사와 상생하며 고객에게 차별화된 쇼핑 경험을 제공하기 위해 이번 AI 방송 생성 시스템을 개발했다\"며 \"앞으로도 AI 기술을 실무에 적극 접목해 AX 속도를...",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158529",
+    "related_count": 1
   }
 ]
