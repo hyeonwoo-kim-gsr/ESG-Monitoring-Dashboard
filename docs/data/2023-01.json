@@ -1,0 +1,226 @@
+[
+  {
+    "date": "2023-01-26",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "편의점에 텀블러 들고 간다…세븐일레븐, 할인 행사 통했네",
+    "description": "세븐일레븐은 지난 2021년 3월부터 ESG(환경·사회·지배구조) 활동의 일환으로 개인 텀블러를 이용해 세븐카페 핫(HOT) 상품 구매 시 200원 할인 판매하는 이벤트를 진행해 오고 있다. 이벤트 초기에는 판매량이 크지...",
+    "link": "https://www.mk.co.kr/article/10618487",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-01-26",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 원두커피 텀블러 판매 50만잔 돌파",
+    "description": "세븐일레븐은 2021년 3월부터 ESG(환경·사회·지배구조) 활동의 일환으로 개인 텀블러를 이용하면 가격을 할인해주는 이벤트를 진행하고 있다. 세븐일레븐은 일회용 플라스틱컵을 줄이기에도 나섰다. 지난해 초 친환경...",
+    "link": "https://view.asiae.co.kr/article/2023012608252351827",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-01-25",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "[세이프 톡] 롯데백화점 '바이킹 전복 사고' … \"안전장치 없었다\"",
+    "description": "롯데백화점과 해당 프로그램을 운영한 외주업체는 안전사고에 대한 구체적인 예방 대책은 없었던 것으로 보이는데요. 놀이 매트와 같은 안전장치만 제대로 마련돼 있었어도 큰 부상은 없었을 것 같은데, 강좌 전 사전...",
+    "link": "http://www.safetimes.co.kr/news/articleView.html?idxno=200508",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2023-01-20",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "벼룩간을 빼먹는 GS리테일…납품업체서 222억 부당수취",
+    "description": "사업자의 불공정한 거래에서 중소기업을 보호하기 위한 정책\"이라며 \"이번 의무고발을 통해서 편의점 업계에서 납품 대금을 온전히 받을 수 있는 공정한 거래 환경이 조성되기를 바란다\"고 덧붙였다. 한편 GS리테일...",
+    "link": "https://www.catchnews.kr/news/articleView.html?idxno=66527",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-01-19",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "중기부, 공정위에 '납품 갑질' GS리테일 고발요청",
+    "description": "앞서 GS리테일은 공정위로부터 재발 방지 명령과 과징금 243억6,800만 원이 부과됐는데, 이번 고발 요청으로 검찰 조사도 받게 됐습니다. 김종력 기자 (raul7@yna.co.kr) #납품갑질 #GS리테일",
+    "link": "http://www.yonhapnewstv.co.kr/MYH20230119015800641/?input=1825m",
+    "related_count": 14,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-01-19",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "중기부, 하도급법 위반한 GS리테일 고발…“우월지위로 222억원 수취”",
+    "description": "감안해 GS리테일을 고발 요청하기로 했다.이대희 중기부 소상공인정책실장은 “의무고발요청제는 거래상 우월한 지위에 있는 사업자의 불공정한 거래에서 중소기업을 보호하기 위한 정책이다”며 “이번...",
+    "link": "http://www.sentv.co.kr/news/view/643818",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-01-19",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "판촉비 등 222억 납품사 전가…\"GS리테일, 고발해 달라\"",
+    "description": "감안해 GS리테일을 고발 요청하기로 했다. 이대희 중기부 소상공인정책실장은 \"의무고발요청제는 거래상 우월한 지위에 있는 사업자의 불공정한 거래에서 중소기업을 보호하기 위한 정책\"이라며 \"이번 의무고발을...",
+    "link": "http://www.newsis.com/view/?id=NISX20230119_0002165241&cID=10402&pID=13000",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-01-19",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS리테일, 판촉비 부당취득...9개 중소기업에 피해 입혔다",
+    "description": "GS리테일이 거래상 우월적 지위를 남용해 중소기업을 대상으로 부당이득을 취한 혐의로 검찰 고발을... 이대희 중기부 소상공인정책실장은 “의무고발요청제는 거래상 우월한 지위에 있는 사업자의 불공정한...",
+    "link": "http://www.shinailbo.co.kr/news/articleView.html?idxno=1652137",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-01-18",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "고창군, '유기농 황토 쌀' 전국 이마트 매장으로 첫 출하",
+    "description": "유기농 황토 쌀은 지난해부터 소규모 수퍼맛켓인 이마트에브리데이에서 판매됐다. 박종대 대표는 \"품질 좋은 쌀을 생산하고 친환경 가공센터에서는 엄격한 품질관리를 통한 쌀을 가공해 소비자가 신뢰하는 전국 최고의...",
+    "link": "http://www.domin.co.kr/news/articleView.html?idxno=1411221",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-01-16",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "가시화된 세븐일레븐 상생 협약… 점주 이탈 막을 '한 수' 나올까",
+    "description": "앞서 지난해 미니스톱을 운영하는 롯데CVS711은 모회사인 롯데CVS를 역합병 형태로 흡수하고 지배구조 단순화에 나섰다. 지난해 11월말 기준 미니스톱에서 세븐일레븐으로 전환한 점포는 850여곳으로 미니스톱 전체...",
+    "link": "https://biz.newdaily.co.kr/site/data/html/2023/01/16/2023011600073.html",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-01-16",
+    "company": "롯데마트",
+    "sentiment": "NEGATIVE",
+    "title": "쿠팡·롯데마트와 CJ제일제당의 마진율 전쟁",
+    "description": "CJ제일제당과 식품업계는 쿠팡이 전형적인 유통 플랫폼기업의 갑질을 하고 있다는 주장을 내세우고 있다.... 대표적인 PB상품 성공 사례로 이마트 자회사 노브랜드가 있다. 노브랜드는 당초 이마트 매장 내에서 팔던...",
+    "link": "http://weekly.hankooki.com/news/articleView.html?idxno=7076286",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2023-01-16",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "롯데백화점 정준호, 신동빈 '뉴롯데' 거스르는 '배짱 경영'?",
+    "description": "유통업계 한 관계자는 \"최근 잇단 안전 관련 사고에 유통업계는 기존 안전 관련 조직을 정비하고 점검을 강화하는 추세\"라며, \"그럼에도 불구하고, 이번 사고는 롯데백화점의 소홀한 안전 대책은 물론, 쉬쉬하려는 행태가...",
+    "link": "https://www.apnews.kr/news/articleView.html?idxno=3007934",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2023-01-11",
+    "company": "GS리테일",
+    "sentiment": "UNCERTAIN",
+    "title": "GS리테일, 갓끈 고쳤나?...중소협력사 상생 발표시기 묘~하네[이수빈의...",
+    "description": "본지가 지난 8일 보도한 공정거래위원회 관련 기사(공정위, GS홈쇼핑 시정명령에 과징금 15.8억 부과 2023.1.8)... (사진=GS리테일) GS샵을 운영하는 GS리테일 입장에서는 협력업체들과 이렇게 상생하고 있다는 심정을 고객...",
+    "link": "http://www.kdfnews.com/news/articleView.html?idxno=103221",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-01-11",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS샵, 중소 협력사 무료 판매방송 매출 400억 달성",
+    "description": "중소 협력사는 이 같은 상생 프로그램을 통해 상품을 알리는 동시에 판로를 넓히고 매출을 확대하는 기회를 가질 수 있었다. 허남준 GS샵 방송사업지원팀장은 “무료 판매방송은 판매수수료가 없어 TV홈쇼핑으로...",
+    "link": "https://www.etnews.com/20230111000006",
+    "related_count": 2,
+    "event_type": "PARTNER_SUPPORT",
+    "source_company": "GS샵"
+  },
+  {
+    "date": "2023-01-11",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "LG유플러스·GS리테일, '상생에 앞장'…납품대금 조기지급, 무료 판매방...",
+    "description": "및 동반성장을 지속적으로 이뤄 나가겠다\"고 밝혔다. GS리테일은 중소 협력사를 대상으로 무료 판매방송을 진행하고 있다. GS리테일은 중소 협력사를 대상으로 무료 판매방송을 진행하고 있다. 사진=GS리테일 지난...",
+    "link": "http://www.ezyeconomy.com/news/articleView.html?idxno=121589",
+    "related_count": 6,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-01-10",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "부산 광복 롯데백화점서 놀이기구 전복 '대참사' … 1명 두개골 골절",
+    "description": "부산 중구 롯데백화점 광복점에서 지난 7일 실내 바이킹이 뒤집혀 4살 어린이가 두개골이 골절되는 등 6명이... 백화점 측은 안전사고에 대한 대비와 대응이 부족했다고 시인했다. 백화점 관계자는 \"선생님들이 좀 더 재밌게...",
+    "link": "http://www.safetimes.co.kr/news/articleView.html?idxno=200096",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2023-01-10",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "GS홈쇼핑, 남품업체와 합의 없이 판촉행사 연장…과징금 15억 8천만원 부...",
+    "description": "공정거래위원회는 '지에스 홈쇼핑'을 운영하는 ㈜지에스리테일의 대규모유통업법 위반행위에 대해 시정명령과 함께 과징금 15억 8천만 원을 부과하기로 결정했다고 밝혔다. ㈜지에스리테일은 지난 2017년부터 지난해...",
+    "link": "http://www.dailypop.kr/news/articleView.html?idxno=65852",
+    "related_count": 3,
+    "event_type": "LEGAL_SANCTION",
+    "source_company": "GS홈쇼핑"
+  },
+  {
+    "date": "2023-01-10",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "공정위, 판촉비용 납품업자에 전가한 GS리테일에 15억8000만원 과징금 부...",
+    "description": "GS그룹 사옥 사진-GS그룹 GS리테일이 자사 홈쇼핑서 판촉행사를 임의로 연장 진행하고 그 소요 비용을 납품업자에게 떠넘기다 16억원에 달하는 과징금을 물게 됐다. 공정거래위원회는 GS홈쇼핑을 운영하는 GS리테일의...",
+    "link": "http://www.nextdaily.co.kr/news/articleView.html?idxno=214271",
+    "related_count": 7,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-01-10",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, 설 앞두고 가맹점·협력사에 대금 1800억 원 조기 지급",
+    "description": "우수 중소 협력사 상품을 자체 브랜드 '리얼프라이스'로 출시해 경쟁력을 높이거나 수출상담회를 지원해 해외 판로 개척을 돕는 등 협력사와 동반 성장하는 지원 사업을 추진합니다. GS리테일 관계자는 \"민족...",
+    "link": "http://www.newskr.kr/news/articleView.html?idxno=85843",
+    "related_count": 40,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-01-09",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "'GS홈쇼핑 갑질'에 쏟아진 \"징벌적 손해배상\" 목소리 [사자경제]",
+    "description": "GS리테일이 대규모유통업법 위반행위로 시정명령과 함께 과징금 15억8000만원을 부과받았다. 작은 사진은... \" \"과징금 내고도 4억2천 개꿀\" \"당장 구속하고 허가 취소해라\" \"GS 계열사들 거의 다 갑질투성이\" \"조사하면...",
+    "link": "http://www.newswell.co.kr/news/articleView.html?idxno=7714",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION",
+    "source_company": "GS홈쇼핑"
+  },
+  {
+    "date": "2023-01-09",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "납품사에 판촉비용 19억 떠넘긴 'GS홈쇼핑' 갑질… 과징금 15억",
+    "description": "사진=연합뉴스 제공 GS홈쇼핑을 운영하는 GS리테일이 사전약정 없이 납품업체에 판매촉진비용을 분담하게 해 15억원이 넘는 과징금을 물게 됐다. 공정거래위원회는 GS리테일이 대규모유통업법을 어기고 판촉 비용을...",
+    "link": "http://www.seoulwire.com/news/articleView.html?idxno=491361",
+    "related_count": 4,
+    "event_type": "LEGAL_SANCTION",
+    "source_company": "GS홈쇼핑"
+  },
+  {
+    "date": "2023-01-09",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "중고나라, 세븐일레븐과 함께 중고거래 서비스 ‘편의점 픽업’ 론칭",
+    "description": "중고나라는 이용자의 시공간의 제약을 줄여주고 사기 등의 범죄를 예방할 수 있다며, 개인정보 노출 위험이나 대면거래의 부담 없이 거래할 수 있을 것이 라고 설명했다.특히 세븐일레븐은 중고나라 이용 고객의 점포...",
+    "link": "http://www.sentv.co.kr/news/view/642562",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  }
+]

@@ -68,5 +68,75 @@
     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01607206635513472",
     "related_count": 1,
     "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2023-02-08",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "이마트24, 공정무역 인증 에코백 도입",
+    "description": "그린e스텝은 이마트24의 시그니처 'e'에 되감은 화살표 표시를 더한 그린색 로고로, 쇼핑백을 문걸이, 책갈피, 벽장식 등 다양하게 재활용할 수 있게 한 이마트24의 친환경 캠페인 중 하나다. 앞서 '아시아 브랜드...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=174449",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-02-08",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "'공정무역 에코백' 도입한 이마트24, ESG 실천 본격 가동한다",
+    "description": "그린e스텝은 이마트24의 시그니처 'e'에 되감은 화살표 표시를 더한 그린색 로고로, 쇼핑백을 문걸이, 책갈피, 벽장식 등 다양하게 재활용할 수 있게 한 이마트24의 친환경 캠페인 중 하나다. 이번 에코백 도입과 관련해...",
+    "link": "http://www.kbiznews.co.kr/news/articleView.html?idxno=93129",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-02-03",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "CU·세븐일레븐·이마트24, 서울시와 '자동심장충격기' 설치 확대 나선다",
+    "description": "편의점 3사 MOU 체결 아주경제=김봉철 기자 nicebong@ajunews.com 양재석 BGF리테일(편의점 CU 운영사)... 및 응급처치 교육을 통해 향후 이마트24가 지역사회를 위한 ‘안전사고 예방 플랫폼’으로 거듭날 예정”이라고 말했다.",
+    "link": "https://www.ajunews.com/view/20230203110349140",
+    "related_count": 4,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-02-03",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "[편의점에서는] 이마트24, 서울시와 자동심장충격기 설치 업무협약 참여...",
+    "description": "위한 ‘안전사고 예방 플랫폼’으로 거듭날 예정”이라고 말했다. 강성두 세븐일레븐 HR부문장(오른쪽)과... ‘아동안전지킴이집’을 운영하는 등 사회 안전을 위한 각종 공익활동에도 앞장서고 있다. 양재석 BGF리테일...",
+    "link": "http://www.newscj.com/article/20230203580050",
+    "related_count": 4,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2023-02-02",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "[유통] 세븐일레븐 GS25 GS샵 BGF 이마트24 이디야커피 스타벅스 굽네",
+    "description": "2018년 7월 유통업계 최초 얼음컵의 재활용율을 높이기 위해 완전 무지 형태의 얼음컵을 개발해 도입했고... ■ CU, 위스키 장인 김창수의 세 번째 위스키 럭키 드로우 판매 CU 김창수 위스키ㅣBGF CU가 한국인 최초 위스키...",
+    "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=274456",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-02-02",
+    "company": "이마트24",
+    "sentiment": "POSITIVE",
+    "title": "GS25-이마트24-세븐일레븐-CU, ESG경영 강화...탄소배출, 일회용품 저감...",
+    "description": "그간 행사에 사용된 현수막은 화학 염료 때문에 재활용이 어려워 행사 종료 후 그대로 버려진 뒤 대부분... 통해 판매하고 이로 인해 얻은 판매 수익금을 'BGF 도시숲 가꾸기 캠페인'에 지원한다는 계획이다.",
+    "link": "http://www.wsobi.com/news/articleView.html?idxno=190358",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-02-02",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 플라스틱 얼음컵→종이컵으로 교체",
+    "description": "세븐일레븐은 그동안 PET-A 소재 플라스틱 얼음컵과 종이얼음컵을 병행 운영했다. 그러나 일회용품 줄이기에 대한 사회적 공감대가 높아지고, 환경·사회책임·지배구조(ESG)경영 실천을 위해 레귤러사이즈 얼음컵을...",
+    "link": "http://www.goodkyung.com/news/articleView.html?idxno=199393",
+    "related_count": 8,
+    "event_type": "ENVIRONMENT_ACTION"
   }
 ]
