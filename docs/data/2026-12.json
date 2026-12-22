@@ -1266,7 +1266,7 @@
     "title": "롯데마트, 송파구서 ‘끝전기부금 나눔 행사’ 진행",
     "description": "롯데마트는 이번 행사로 임직원 기부금을 취약계층에 환원한 데 이어 앞으로도 임직원과 함께하는 다양한 상생 활동을 진행해 지역사회에 실질적인 도움을 줄 수 있는 ESG 경영을 이어갈 계획이다. 서울시 송파구에...",
     "link": "https://www.seoultimes.news/news/article.html?no=2000103762",
-    "related_count": 4
+    "related_count": 3
   },
   {
     "date": "2026-12-18",
@@ -1311,7 +1311,7 @@
     "title": "롯데마트, 임직원 급여 끝전 모아 이웃에 따뜻한 겨울 선물",
     "description": "롯데마트는 앞으로도 임직원과 함께하는 다양한 상생 활동을 진행함으로써 지역사회에 실질적인 도움을 줄 수 있는 ESG 경영을 이어갈 계획이다. 차우철 롯데마트 대표는 “임직원들이 한마음으로 모은 작은 정성이...",
     "link": "http://www.segyebiz.com/newsView/20261220508820?OutUrl=naver",
-    "related_count": 4
+    "related_count": 2
   },
   {
     "date": "2026-12-20",
@@ -1329,6 +1329,69 @@
     "title": "현대홈쇼핑, AI로 판 흔든다...쇼호스트도 카메라도 없다",
     "description": "임현태 현대홈쇼핑 채널전략디비전 부문장은 \"중소 협력사와 상생하며 고객에게 차별화된 쇼핑 경험을 제공하기 위해 이번 AI 방송 생성 시스템을 개발했다\"며 \"앞으로도 AI 기술을 실무에 적극 접목해 AX 속도를...",
     "link": "https://www.techm.kr/news/articleView.html?idxno=158529",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-21",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, 시니어 도보 배달 사업 30만건 돌파… 일자리 창출 공헌",
+    "description": "GS리테일은 기후변화 대응을 위한 전사적 관리체계를 구축하고 실질적인 온실가스 감축 활동과 가치사슬 전반의 환경경영을 지속적으로 강화해 왔다. 특히 환경경영의 실행력을 높이기 위해 ESG위원회와...",
+    "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46560",
+    "related_count": 5
+  },
+  {
+    "date": "2026-12-22",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 지역아동센터 76곳에 성탄 선물 4900만원어치 후원",
+    "description": "세븐일레븐은 지역상생, 나라사랑, 일상행복을 주제로 ESG 활동을 펼치고 있다. 올해는 지역 농가의 일손과 농산물 판매를 돕고 전국 '그냥드림' 사업장에 농산물을 지원했다. 어린이날을 맞아 보바스병원 환아를 위한...",
+    "link": "https://www.slist.kr/news/articleView.html?idxno=791664",
+    "related_count": 3
+  },
+  {
+    "date": "2026-12-21",
+    "company": "이마트",
+    "sentiment": "NEGATIVE",
+    "title": "344억 적자에도 이마트엔 717억 배당, 직원엔 임금동결…적자 스타벅스...",
+    "description": "스타벅스를 운영하는 SCK컴퍼니가 올해 적자전환에도 모회사인 이마트에 지난해와 동일한 규모의 배당금을... 한 재계(또는 기업지배구조) 전문가는 \"경영 성과를 주주와 나누는 것이 기업 경영의 원칙이라면, 실적...",
+    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307540",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-21",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "[유통 BRIEF] 쿠팡·롯데마트·아이파크몰, 연말 맞아 지역사회 온정 나...",
+    "description": "사진제공=쿠팡  유통업계가 연말을 맞아 지역사회 취약계층과 아동·청소년을 위한 사회공헌 활동을... 차우철 롯데마트 대표, 남은정 삼전종합사회복지관장의 모습. 사진제공=롯데마트 롯데마트도 임직원 기부금을...",
+    "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148670",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-22",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, '코아시스' 1주년 맞아 협력사와 상생 행사",
+    "description": "현대홈쇼핑이 직접 운영하는 오프라인 화장품 편집매장 '코아시스(Coasis)'의 첫돌을 기념해 파트너 업체에 고마움을 표하는 상생의 자리를 마련했다. '해피 코아시스 데이(Happy Coasis Day)'라는 이름의 이 행사는 지난 21일...",
+    "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256261",
+    "related_count": 6
+  },
+  {
+    "date": "2026-12-21",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대지에프홀딩스, 현대홈쇼핑지주 흡수합병…내년 2월 완료",
+    "description": "이번 합병으로 현대백화점그룹은 장기간 추진해 온 현대홈쇼핑 지배구조 개편을 최종 마무리한다. 사업회사인 현대홈쇼핑은 중간지주회사 역할을 해소하고 본업 경쟁력 강화에 집중하게 되며, 현대지에프홀딩스는...",
+    "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229785",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-21",
+    "company": "롯데백화점",
+    "sentiment": "POSITIVE",
+    "title": "롯데·신세계백화점, 연말 캐릭터 팝업 경쟁…현대백화점 한섬, 폐의류...",
+    "description": "제작 롯데백화점과 신세계백화점이 크리스마스와 연말을 앞두고 인기 캐릭터를 활용한 체험형... 재고 의류는 내년 상반기 라오스와 스리랑카, 가나 등 개발도상국 취약계층에 기부할 예정이다. 한섬은 앞서 2021년에도...",
+    "link": "https://sateconomy.co.kr/news/view/1065600342339768",
     "related_count": 1
   }
 ]
