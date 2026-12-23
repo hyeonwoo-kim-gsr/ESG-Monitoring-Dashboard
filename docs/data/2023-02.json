@@ -138,5 +138,35 @@
     "link": "http://www.goodkyung.com/news/articleView.html?idxno=199393",
     "related_count": 8,
     "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-02-14",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 업계 최초 전 스튜디오에 미디어월 확대 운영",
+    "description": "CJ온스타일 TV커머스사업부 박승표 경영리더는 \"계속해서 미래형 커머스 진화를 선도할 디지털 방송 인프라 구축에 앞장섬과 동시에 지속 가능한 ESG 경영을 위한 전사적 노력을 꾸준히 이어 나갈 것\"이라고 말했다.",
+    "link": "http://www.ntoday.co.kr/news/articleView.html?idxno=96189",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2023-02-13",
+    "company": "롯데홈쇼핑",
+    "sentiment": "NEGATIVE",
+    "title": "롯데홈쇼핑·SK스토아·신세계쇼핑, 화장품 과장광고 법정 제재",
+    "description": "광고하면서 롯데홈쇼핑과 동일한 오류를 범해 주의 처분을 받았다. 한편, 방심위 결정은 '문제없음', 행정지도 단계인 '의견제시'와 '권고', 법정 제재인 '주의'와 '경고' '프로그램 정정·수정·중지나 관계자 징계' '과징금...",
+    "link": "http://www.sisajournal.com/news/articleView.html?idxno=256295",
+    "related_count": 3,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2023-02-09",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[유통가 레이더] 롯데마트·슈퍼, 통합 소싱 시너지... \"제주농가 돕는...",
+    "description": "최근 통합 소싱을 진행 중인 롯데마트와 롯데슈퍼가 '규모의 경제'를 실현해 시너지를 창출했습니다.... 이 같은 노력을 통해, 물류 전 과정에서 ESG(환경·사회·지배구조) 가치를 실현하겠다는 목표다. 우아한청년들...",
+    "link": "http://www.greened.kr/news/articleView.html?idxno=300855",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
   }
 ]
