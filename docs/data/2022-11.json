@@ -46,7 +46,7 @@
     "title": "BGF리테일, 올해 ESG 평가 통합 A …3년 연속 획득",
     "description": "BGF리테일이 ESG 평가 A를 획득했다. CU를 운영하는 BGF리테일이 한국ESG기준원(KCGS)의 2022년 ESG 평가에서 3년... 올해는 탄소 중립을 위한 환경친화적 물류 활동 등을 통해 업계에서 유일하게 9년 연속 국토교통부의...",
     "link": "http://www.inews24.com/view/1542527",
-    "related_count": 14,
+    "related_count": 21,
     "event_type": "ESG_RATING_AWARD"
   },
   {
@@ -88,5 +88,45 @@
     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=106226",
     "related_count": 2,
     "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2022-11-22",
+    "company": "현대홈쇼핑",
+    "sentiment": "NEGATIVE",
+    "title": "방심위, 1천700건 오배송 사고 낸 현대홈쇼핑 ‘권고’ 그쳐",
+    "description": "방심위 관제실 사진=방심위 심의팀은 적립금 안내를 우선 실시한 이유에 대해 “개인정보 때문에 연락이 안... 롯데홈쇼핑 '권고'·GS샵 '의견진술' 결정 GS샵 샤피라이브 방송 이미지 이날 함께 안건에 오른 롯데홈쇼핑의...",
+    "link": "https://zdnet.co.kr/view/?no=20221122163418",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2022-11-22",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, 대한적십자사에 2억원 전달…저소득 여성청소년·출산 예정...",
+    "description": "현대홈쇼핑은 저소득 출산 예정자를 지원하는 'H!-MOM', 여성 청소년을 후원하는 'H!-Girl', 미혼모를 지원하는 'H!-Change' 등 다양한 취약계층 지원 사업을 운영하고 있다. 이번에 전달한 지원금은 여성 위생용품과...",
+    "link": "https://www.sportschosun.com/ext/2022-11-22/202211230100171800022653",
+    "related_count": 16,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2022-11-22",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[독립사진]현대홈쇼핑, 취약층 여성청소년 등에 2억 후원",
+    "description": "",
+    "link": "https://www.sedaily.com/NewsView/26DQ5R4FWH",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2022-11-18",
+    "company": "BGF",
+    "sentiment": "NEGATIVE",
+    "title": "女 인재 양성 무관심?…BGF·코리아세븐, 여성임원 '0명'",
+    "description": "BGF리테일이 올해 발표한 '2022 지속가능 경영보고서'를 보면 \"BGF리테일은 유능한 여성 인재가 능력을 충분히 발휘해 차세대 리더로 성장하고 롤 모델이 될 수 있도록 조직문화를 만들기 위해 노력하고 있다\"며 \"여성인력...",
+    "link": "http://news.tf.co.kr/read/economy/1979940.htm",
+    "related_count": 1,
+    "event_type": "CONTROVERSY"
   }
 ]
