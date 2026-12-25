@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T11:06:13+09:00",
+  "last_updated": "2026-12-25T11:02:47+09:00",
   "bills_total": 126,
   "laws_total": 11,
-  "since": "2024-12-24",
+  "since": "2024-12-25",
   "last_stats": {},
   "last_failures": [
     "의안: 요청 실패: https://open.assembly.go.kr/portal/openapi/TVBPMBILL11 (HTTPSConnectionPool(host='open.assembly.go.kr', port=443): Max retries exceeded )",
