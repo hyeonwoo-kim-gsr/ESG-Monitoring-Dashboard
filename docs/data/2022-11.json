@@ -128,5 +128,298 @@
     "link": "http://news.tf.co.kr/read/economy/1979940.htm",
     "related_count": 1,
     "event_type": "CONTROVERSY"
+  },
+  {
+    "date": "2022-11-24",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑 \"친환경·상생·사회공헌까지…ESG 경영 빛났다\"",
+    "description": "향후 '환경지표 개발 및 관리·감독', '업사이클링 자재 활용처 확대', '파트너사 동반성장 활동 강화' 등 지속가능경영을 가속화할 예정이다. 이동규 롯데홈쇼핑 ESG실장은 \"ESG 경영 선포 1주년을 맞은 올해, 친환경...",
+    "link": "https://www.youthdaily.co.kr/news/article.html?no=116068",
+    "related_count": 3,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2022-11-24",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "ESG 경영 실천... 롯데홈쇼핑, 'KSI' 3년 연속 1위 수상",
+    "description": "이날 시상식에서 롯데홈쇼핑은 '대한민국 지속가능성지수' 홈쇼핑 부문 1위를 수상했다. ▲사회적 책임 촉진 ▲고용관계 보장 ▲개인정보 보호 강화 등 6개 평가 지표에서 1위를 기록했다. '환경경영체계 국제 인증...",
+    "link": "http://www.meconomynews.com/news/articleView.html?idxno=72743",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2022-11-21",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑 친환경 독서공간 `남산하늘뜰` 개관",
+    "description": "ESG경영(환경·사회·지배구조)이 기업의 지속 가능한 발전과 생존에 필수 요소가 되고 있는 가운데, 롯데홈쇼핑이 관련 활동을 강화하고 있어 주목된다. 21일 유통업계에 따르면 롯데홈쇼핑은 지난해 8월 ESG경영을 선포한...",
+    "link": "http://www.dt.co.kr/contents.html?article_no=2022112202101732102003&ref=naver",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-20",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "폐현수막 활용해 남산에 독서공간 마련... 롯데홈쇼핑, 미래 세대 위한...",
+    "description": "롯데홈쇼핑은 지난해 8월 환경·사회·지배구조(ESG)경영을 선포한 이후, 전담 조직을 구성하고 체계적인 ESG경영체계 내재화에 힘쓰고 있다. 특히 친환경 도서관 조성, 도심숲 조성 등 친환경 경영을 통한 사회적 책임...",
+    "link": "http://www.fnnews.com/news/202211201828051326",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-17",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[유통산책-ESG] 롯데마트 생수 PB '환경성적표지인증'부터 스타벅스 '커...",
+    "description": "◆BGF리테일, 대·중소기업 동반성장 유공포상 국무총리표창 BGF리테일은 지난 15일 서울 양천구 목동에서... 한편, 이번에 인증받은 PB 상품은 비닐 라벨이 없고 재활용 편의성을 높여 생산됐다. ◆스타벅스, ‘커피박...",
+    "link": "http://www.g-enews.com/ko-kr/news/article/news_all/2022111709440496081c3c506100_1/article.html",
+    "related_count": 2,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2022-11-15",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[유통산책-ESG] 롯데마트'폐가전 수거 캠페인부터 GS25, 빨대 필요없는 ...",
+    "description": "온실가스를 연간 최대 300t까지 줄일 수 있을 것으로 내다보고 있다. 국제환경법센터(CIEL)는 플라스틱 1t당 약 5t의 온실가스가 배출되는 것으로 추산했다. #GS25, #공영홈쇼핑, #롯데하이마트 송수연 글로벌이코노믹 기자",
+    "link": "http://www.g-enews.com/ko-kr/news/article/news_all/2022111510251339231c3c506100_1/article.html",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-13",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "‘ESG·수익성’ 최고 기업은…BGF·금호석화·KT&G ‘톱10’ 진입",
+    "description": "ESG 중·장기 목표로 ‘온실가스 배출량 50% 저감’, ‘2050년까지 탄소 중립 달성’, ‘2030년까지 폐기물... 2022년 ROESG 조사에서는 상위 10개 기업 중 BGF리테일·금호석유화학·KT&G가 신규 진입했다. 그중 BGF리테일...",
+    "link": "https://magazine.hankyung.com/business/article/202211095721b",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2022-11-13",
+    "company": "신세계백화점",
+    "sentiment": "POSITIVE",
+    "title": "지역 상생 롤모델로 우뚝 선 광주신세계백화점",
+    "description": "지난 1995년 유통업계 최초로 현지 법인을 세운 광주신세계백화점이 지역사회 상생의 롤모델로 부상하고... “광주신세계는 지역을 둘러싼 다양한 시장 환경의 변화에 민감도를 높이고 중장기적 대응과 지속가능한 경영...",
+    "link": "https://www.sedaily.com/NewsView/26DM13WB7V",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2022-11-10",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트·롯데슈퍼, 파트너사 초청 콘퍼런스 'The New Lotte Grocery Day' 공...",
+    "description": "그 일환으로 불공정거래를 방지하기 위한 내부 신고 제도와 주기적인 공정거래교육 등이 포함된 자율준수 프로그램도 시행할 예정이다. 롯데마트 강성현 대표, 롯데슈퍼 남창희 대표는 \"코로나 팬데믹으로 어려웠던...",
+    "link": "https://www.sportschosun.com/ext/2022-11-10/202211110100081770010350",
+    "related_count": 4,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2022-11-10",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "'통합소싱' 롯데마트·슈퍼, 그로서리 전문매장 전환 속도낸다",
+    "description": "그 일환으로 불공정거래를 방지하기 위한 내부 신고 제도와 주기적인 공정거래교육 등이 포함된 자율준수 프로그램도 시행할 예정이다. 롯데마트 강성현 대표와 롯데슈퍼 남창희 대표는 \"코로나 팬데믹으로 어려웠던...",
+    "link": "http://www.apnews.kr/news/articleView.html?idxno=3006591",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2022-11-09",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "[유통가 레이더] \"파트너사와 함께 'No.1' 도약\"... 롯데마트·슈퍼, 파트...",
+    "description": "남창희 롯데슈퍼 대표이사가 콘퍼런스에 참석한 파트너사에 감사 인사를 하는 모습.[사진=롯데쇼핑] ○..... CJ제일제당의 사료∙축산 독립법인 CJ피드앤케어(Feed&Care)가 가축분뇨를 비료로 재활용하는 차별화된 기술로...",
+    "link": "http://www.greened.kr/news/articleView.html?idxno=298753",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2022-11-09",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "\"협력사와 '그로서리 넘버원' 도약\" 롯데마트·슈퍼, 콘퍼런스 개최",
+    "description": "그 일환으로 불공정거래를 방지하기 위한 내부 신고 제도와 주기적인 공정거래 교육 등을 포함한 자율준수 프로그램도 시행할 예정이다. 강성현 롯데마트 대표, 남창희 롯데슈퍼 대표는 \"코로나 팬데믹으로 어려웠던...",
+    "link": "https://www.socialvalue.kr/news/view/1065561956998626",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2022-11-08",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "민주노총 \"현대백화점 정지선 회장 아울렛 화재참사 책임져야\"",
+    "description": "특히 현대백화점그룹 김형종 사장과 하청업체 대표 2명이 중대재해처벌법으로 입건된 부분을 야기하며, 중대재해처벌법은 노동자와 시민재해에 실질적인 최고 경영책임자를 처벌해 안전사고 예방을 강화 시키는...",
+    "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=687280",
+    "related_count": 2,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2022-11-04",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "'대전아울렛 화재' 노동부, 현대백화점 경영진 수사 본격",
+    "description": "중대재해처벌법은 상시 근로자 수 50인 이상인 사업장에서 사망자 1 명 이상, 전치 6개월 이상 부상자 2명 이상의 중대산업재해가 발생하면 적용된다. 현대백화점 관계자는 \"관련 내용을 확인 중\"이라며 \"원인 규명에...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2027847",
+    "related_count": 2,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2022-11-04",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "현대백화점 사장 등 3명 '중대재해처벌법 위반' 혐의 입건",
+    "description": "원청인 현대백화점 경영책임자와 하청업체 대표 등이 피의자 신분으로 전환돼 입건될 예정이다.중대재해처벌법에 따라 상시 근로자 수 50인 이상인 사업장에서 안전사고로 사망자가 발생할 경우 사업주 또는...",
+    "link": "https://news.mtn.co.kr/news-detail/2022110409531258225",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2022-11-03",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "노동청, 대전아울렛 참사 관련 현대백화점 사장·하청업체 대표 입건",
+    "description": "업무를 맡긴 원청으로서 안전관리·감독 책임을 지는 현대백화점이 중대재해처벌법으로 처벌받게 되면 이는 유통업계의 첫 사례가 된다. 중대재해처벌법에 따르면 안전사고로 노동자가 사망할 경우 사업주 또는...",
+    "link": "https://www.news1.kr/articles/4853730",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2022-11-03",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS샵, 디지털 스튜디오로 ESG경영 앞장",
+    "description": "GS리테일의 홈쇼핑 GS샵이 디지털 스튜디오 전환을 통해 매출 증가와 환경보호에 앞장서고 있다고 3일... 등 ESG 기반 경영을 위해 꾸준히 노력할 것\"이라며 \"고객들에게는 더욱 차별화된 방송 영상을 통해 다양한 쇼핑...",
+    "link": "https://www.dailyimpact.co.kr/news/articleView.html?idxno=87909",
+    "related_count": 14,
+    "event_type": "ENVIRONMENT_ACTION",
+    "source_company": "GS샵"
+  },
+  {
+    "date": "2022-11-03",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS샵 “스크린월 도입 이후 소품 폐기물 8톤 감소”",
+    "description": "GS샵이 스튜디오 디지털 전환을 통해 환경보호 및 매출 증가에 힘쓴다. GS리테일이 운영하는 홈쇼핑 GS샵은... 세트 폐기물을 90%까지 줄이는 등 ESG(환경·사회·지배구조) 기반 경영을 위해 꾸준히 노력하겠다”고 말했다.",
+    "link": "https://www.ddaily.co.kr/news/article.html?no=250282",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION",
+    "source_company": "GS샵"
+  },
+  {
+    "date": "2022-11-03",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "\"디지털 스튜디오 도입...폐기물 줄고, 매출 늘고\" GS샵",
+    "description": "GS리테일이 운영하는 홈쇼핑 GS샵이 디지털 스튜디오 전환을 통해 매출 증가와 폐기물 감소라는 두 마리... 세트 폐기물을 90%까지 줄이는 등 환경·사회·지배구조(ESG) 기반 경영을 위해 꾸준히 노력할 것\"이라고 말했다.",
+    "link": "http://www.fnnews.com/news/202211030829586305",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION",
+    "source_company": "GS샵"
+  },
+  {
+    "date": "2022-11-02",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF그룹 소재 회사 합병…성장 모멘텀 가동",
+    "description": "확장과 탄소중립과 ESG에 기여할 수 있는 핵심 소재들에 대한 육성을 의미한다. 이를 실현시키기 위해 적극적인 R&D 투자와 국내외 기술 기반 회사들에 대한 인수 등을 통해 경쟁력을 강화할 방침이다. BGF그룹...",
+    "link": "http://www.shinailbo.co.kr/news/articleView.html?idxno=1617824",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-02",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "[ESG 동향] BGF그룹, 친환경 플라스틱 소재부문 본격 강화한다",
+    "description": "BGF리테일은 합병법인 BGF에코머티리얼즈를 통해 향후 그룹차원의 소재 부문 역량을 강화한다는 방침이다. 특히 '신소재' '바이오소재' '재활용소재(PCR·PIR) ' 등 신성장동력 키워드 3가지를 꼽아 집중한다는...",
+    "link": "http://www.greened.kr/news/articleView.html?idxno=298578",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "KOPLA, BGFecomaterials로 사명 변경 예정…\"새 시대 개막\"",
+    "description": "확장과 탄소중립과 ESG에 기여할 수 있는 핵심 소재들에 대한 육성을 의미한다. 이를 실현시키기 위해 적극적인 R&D 투자와 국내·외 기술 기반 회사들에 대한 인수 등을 통해 경쟁력을 강화할 계획이다. BGF그룹...",
+    "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=12439",
+    "related_count": 14,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "코프라, BGF에코머티리얼즈로 사명 변경…소재 경쟁력 강화",
+    "description": "BGF그룹 측은 \"새롭게 태어나는 BGFecomaterials는 적극적인 연구개발(R&D) 투자와 함께 국내외 기술 기반 기업들과 탄소중립, ESG 실천에 기여할 수 있도록 사업경쟁력을 꾸준히 확보할 계획\"이라고 전했다. BGF그...",
+    "link": "https://www.ekn.kr/web/view.php?key=20221101010000167",
+    "related_count": 32,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF 품에 안긴 코프라…새이름 달고 전문소재사 발돋움",
+    "description": "확장과 탄소중립과 ESG에 기여할 수 있는 핵심 소재들에 대한 육성을 의미한다. 이를 실현시키기 위해 적극적인 R&D 투자와 국내·외 기술 기반 회사들에 대한 인수 등을 통해 경쟁력을 강화할 계획이다. BGF그룹...",
+    "link": "http://www.g-enews.com/ko-kr/news/article/news_all/2022110109233522941c3c506100_1/article.html",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "\"경영 효율화 목표\" BGF 지배구조 개편",
+    "description": "BGF에코머티리얼즈의 성장을 이끌 3가지 키워드는 신소재, 바이오 소재, 재활용소재(PCR, PIR)가 꼽힌다. BGF그룹 관계자는 \"이번 지배구조 개편 및 사명 변경은 BGF그룹 소재 부문의 본격적인 출사표\"라며 \"빠르게...",
+    "link": "http://www.fnnews.com/news/202211011809268694",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF그룹, 소재 부문 계열사 합병...‘BGF에코머티리얼즈’로 이름 바꾼다",
+    "description": "회사는 성장을 이끌 3가지 키워드로 신소재, 바이오 소재, 재활용소재(PCR, PIR)를 꼽았으며, 이를 바탕으로 미래 시장을 선점한다는 복안이다. BGF그룹 관계자는 “이번 지배구조 개편 및 사명 변경은 BGF그룹...",
+    "link": "https://economist.co.kr/2022/11/01/industry/distribution/20221101105825724.html",
+    "related_count": 3,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF그룹 KOPLA, 합병 후 사명 변경…신소재 사업 성장동력 마련",
+    "description": "이를 대비하기 위해 KOPLA는 재활용 원료 사용을 증명해주는 GRS(Global Recycled Standard) 인증과 전 생애주기에서 발생하는 탄소배출량에 대한 인증인 Carbon Trust 인증 취득을 준비하고 있다. BGF에코바이오는...",
+    "link": "http://www.inews24.com/view/1534325",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF그룹, 코프라·BGF에코바이오 합병 후 사명 개정",
+    "description": "특히 코프라의 완전 자회사인 신일테크는 재활용 소재 전문 기업이다. BGF에코바이오는 바이오플라스틱 소재 관련 발포 기술을 보유 중인 KBF를 인수한 후 발포 기술을 최초로 상용화한 바 있다. BGF그룹은 양사간...",
+    "link": "http://news.heraldcorp.com/view.php?ud=20221101000103",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-11-01",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "올해는 서울 노원 백사마을… 세븐일레븐 연탄 나눔 봉사",
+    "description": "한편 세븐일레븐은 지난해 ESG(환경·사회·지배구조) 경영을 선언하고 'Angel(앤젤) 7'을 테마로 지역사회를 위한 후원과 봉사활동을 지속해 나가고 있다. 대표적인 사회 공헌활동으로 지난 2013년부터 10년째 40여 회 이상...",
+    "link": "http://www.dt.co.kr/contents.html?article_no=2022110102109932102002&ref=naver",
+    "related_count": 3,
+    "event_type": "COMMUNITY_CSR"
   }
 ]
