@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2022-07-30",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "\"미세먼지 줄이는 도심 속 친환경 쉼터\" 롯데홈쇼핑, 4번째 '숨;편한 포...",
+    "description": "▲롯데홈쇼핑은 지난 28일, 서울 영등포구에 친환경 녹지공간 '숨;편한 포레스트' 4호를 조성하고, 완공식을... 한편, 지난 5월에는 선거 이후 대량 발생하는 폐현수막을 업사이클링 섬유패널로 재활용해 남산도서관 옥외...",
+    "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=99040",
+    "related_count": 10,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-07-29",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "[SR유통] 롯데홈쇼핑, 영등포 당산근린공원에 미세먼지 저감 녹지공간 ...",
+    "description": "이날 행사에는 이동규 롯데홈쇼핑 환경ㆍ사회ㆍ지배구조(ESG)실장, 정태용 환경재단 사무처장, 황의식 영등포구청 공원정책팀장을 비롯한 관계자들이 참석했다. 롯데홈쇼핑은 미세먼지 저감을 위해 도심 속 녹지공간...",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=117966",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  }
+]

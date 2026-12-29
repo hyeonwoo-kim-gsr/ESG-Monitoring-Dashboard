@@ -356,7 +356,67 @@
     "title": "\"신선도 높이고 전력 절감\" 롯데슈퍼, SSM 처음 '냉장고 문달기' 나선다",
     "description": "이런 냉장 쇼케이스 문달기는 전기 에너지 절감, 탄소 중립(탄소 배출 저감) 실천뿐 아니라 본질적으로 문을... 이산화탄소도 연간 약 81만톤을 줄일 수 있다. 롯데슈퍼는 \"166개 점포 냉장고 문 설치가 완료되면 연간 2785MWh...",
     "link": "https://www.socialvalue.kr/news/view/1065576365527213",
-    "related_count": 7,
+    "related_count": 8,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-09-05",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 자원순환의 날 맞아 협력사에 1억원 상당 종이테이프 물품...",
+    "description": "이를 통해 CJ온스타일이 저감해 온 비닐 및 플라스틱 사용량은 상암동 서울월드컵경기장 면적의 약 154배에 해당하는 140만㎡, 무게로 82톤에 달한다. 또한 택배 근로자들을 위한 착한 손잡이 배송 박스를 도입하고...",
+    "link": "https://www.socialvalue.kr/news/view/1065577088297599",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-09-05",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ프레시웨이, 어린이 성장·발달 상품 개발 착수…CJ온스타일, 협력사...",
+    "description": "소재별로 고온 세척·건조·코팅·압축 등 재활용 가능한 상태로 만드는 과정을 거쳐 메신저백과 크로스백... CJ온스타일, 협력업체에 1억 원 상당 종이테이프 물품 지원 CJ온스타일은 오는 6일 자원 순환의 날을 맞아...",
+    "link": "http://www.sisaon.co.kr/news/articleView.html?idxno=142565",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-09-05",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "임직원 '갑질' 문제 발생한 롯데백화점....정준호 대표 직접 사과에다 ...",
+    "description": "롯데백화점이 사내 '갑질' 문제로 시끄럽자 대책으로 이른바 '소통 도우미'를 임명해 백화점과 아울렛 각 점포에 배치했다. 특히 갑질문제로 인해 정준호 롯데백화점 대표(롯데쇼핑 백화점사업부장)가 해당 직원에게 직접...",
+    "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=28394",
+    "related_count": 2,
+    "event_type": "LABOR_DISPUTE"
+  },
+  {
+    "date": "2022-09-02",
+    "company": "롯데슈퍼",
+    "sentiment": "POSITIVE",
+    "title": "롯데슈퍼 '냉장고 문달기'로 전력사용·탄소배출↓",
+    "description": "관심과 함께 지속가능한 경영활동을 추구할 것”이라고 말했다. 한편 롯데슈퍼는 이번 협력 사업을 진행하기 전인 지난해부터 자체적으로 수산, 축산 냉장고에 문을 설치해 현재까지 62개점에 설치를 완료했다. [신아일보]",
+    "link": "http://www.shinailbo.co.kr/news/articleView.html?idxno=1594490",
+    "related_count": 17,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-09-02",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "현대홈쇼핑, 새 ESG 캐치프레이즈 공개",
+    "description": "한편, 현대홈쇼핑은 2018년부터 유통업계 최초로 아이스팩 재활용, 프라이팬 업사이클링 등 친환경 캠페인을 비롯해 사회공헌 활동을 꾸준히 진행해 왔다. 지난해에는 한국기업지배구조원(KGCS)의 기업 ESG 평가에서...",
+    "link": "http://www.wsobi.com/news/articleView.html?idxno=173622",
+    "related_count": 3,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2022-09-01",
+    "company": "롯데슈퍼",
+    "sentiment": "POSITIVE",
+    "title": "롯데슈퍼, 냉장 쇼케이스에 문 설치로 친환경 경영 앞장선다",
+    "description": "등은 국민의 일상생활 및 미래와 직결되는 이슈인 만큼 롯데슈퍼는 이번 '냉장고 문달기' 협력 사업을 적극 추진하려 한다\"며 \"친환경 활동에 대한 꾸준한 관심과 함께 지속가능한 경영활동을 추구할 것\"이라고 말했다.",
+    "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=101102",
+    "related_count": 1,
     "event_type": "ENVIRONMENT_ACTION"
   }
 ]
