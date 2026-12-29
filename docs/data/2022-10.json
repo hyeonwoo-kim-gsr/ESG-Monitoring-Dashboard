@@ -229,5 +229,106 @@
     "related_count": 8,
     "event_type": "CONTROVERSY",
     "source_company": "GS홈쇼핑"
+  },
+  {
+    "date": "2022-10-13",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "동명대 광고PR학과, 7회 연속 10명 GS SHOP 콘텐츠 리더 배출",
+    "description": "GS SHOP 콘텐츠 리더 장학은 한국언론학회가 GS리테일의 후원으로 영상 분야에서 재능을 가진 대학생을 선발해 장학금을 수여하면서 우수 인재를 양성하는 장학 프로그램이다.",
+    "link": "https://view.asiae.co.kr/article/2022101315230785044",
+    "related_count": 4,
+    "event_type": "COMMUNITY_CSR",
+    "source_company": "GS SHOP"
+  },
+  {
+    "date": "2022-10-12",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "[유통÷나누기 세상＋더하기] GS리테일, 기후위기 대응‧스타벅스, 커피...",
+    "description": "BGF복지재단은 장애아동 특수학교에서 운영하는 오케스트라단에 문화예술 교육을 지원하기로 약속했다.... 최초로 재활용환경성평가 승인을 받은 커피찌꺼기로 제작한 업사이클링 제품인 커피박 화분을 선보인다....",
+    "link": "https://www.news2day.co.kr/article/20221012500152",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-10-11",
+    "company": "세븐일레븐",
+    "sentiment": "POSITIVE",
+    "title": "세븐일레븐, 임직원 대상 '친환경 전기차' 110대 추가 보급",
+    "description": "사진=세븐일레븐 제공  세븐일레븐이 ESG(환경·사회·지배구조) 경영과 임직원 복지를 위해 친환경 전기차를 110대를 추가 보급했다고 11일 밝혔다. 회사는 롯데렌탈과 협력해 현장 직원 복지 증진 및 효율을 위해...",
+    "link": "http://sports.hankooki.com/news/articleView.html?idxno=6809497",
+    "related_count": 5,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-10-11",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "경찰, 현대백화점 본사 압수수색…대전 아웃렛 화재 참사 관련",
+    "description": "경찰이 11일 오후 서울 강남구 대치동에 위치한 현대백화점그룹 본사를 압수수색했다. 8명의 사상자를 낸... 대전 현대프리미엄아웃렛에서 발생한 대형 화재와 같은 산업재해 재발을 막기 위해서다. 점검 대상은 전국...",
+    "link": "http://news.mk.co.kr/newsRead.php?no=897300&year=2022",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2022-10-07",
+    "company": "현대백화점",
+    "sentiment": "POSITIVE",
+    "title": "[더벨]현대백화점 계열 지누스, ESG 대전환 잰걸음",
+    "description": "한국기업지배구조연구원(KCGS)에 따르면 현대백화점그룹의 6개 상장 계열사(현대백화점·현대홈쇼핑... 무엇보다 환경 부문이 취약한 지누스는 현대백화점그룹 기조에 발맞춰 오는 2030년까지 탄소중립(Net Zero)을...",
+    "link": "http://www.thebell.co.kr/front/free/contents/news/article_view.asp?key=202210060751210380106480",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-10-07",
+    "company": "현대백화점",
+    "sentiment": "NEGATIVE",
+    "title": "아울렛 화재에 성남FC 의혹까지...현대백화점, 잇단 검찰 조사에 '초긴장...",
+    "description": "아웃렛을 운영하는 현대백화점은 규모 측면에서 중대재해법 적용 대상이다. 지난 1월 27일 시행된 중대재해법은 산업현장에서 중대재해가 발생했을 때 사업주에게 책임을 묻고 처벌하는 법이다. 상시 근로자 수 50인 이상...",
+    "link": "https://isplus.com/2022/10/07/life/economy/20221007070024551.html",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2022-10-06",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑 중소기업 상품 홍보영상 제작 지원, 소상공인 프로그램도 확...",
+    "description": "롯데홈쇼핑이 ESG(환경, 사회, 지배구조)경영을 강화하기 위해 동반성장에 힘쓰고 있다. 롯데홈쇼핑은 6일 중소기업을 대상으로 한 방송제작 지원과 해외판로 개척 지원 등 여러 경로를 통해 동반성장에 노력을 기울이고...",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=294661",
+    "related_count": 1,
+    "event_type": "PARTNER_SUPPORT"
+  },
+  {
+    "date": "2022-10-05",
+    "company": "GS리테일",
+    "sentiment": "NEGATIVE",
+    "title": "[ESG 나우]추락하는 허연수號…GS리테일, '동반성장 최우수' 타이틀도 잃...",
+    "description": "GS리테일이 갑질 논란에 휘말린 것은 이번이 처음이 아니다. 지난해에는 판촉비 대부분을 떠넘기고 방청객 등 판매 보조 인력으로 납품업체 직원을 동원한 갑질로 GS리테일 산하 홈쇼핑 부문(GS샵)이...",
+    "link": "https://www.newsway.co.kr/news/view?tp=1&ud=2022100507593026881",
+    "related_count": 1,
+    "event_type": "LEGAL_SANCTION"
+  },
+  {
+    "date": "2022-10-05",
+    "company": "세븐일레븐",
+    "sentiment": "NEGATIVE",
+    "title": "이장섭 \"편의점 가맹본사 갑질분쟁…세븐일레븐 불명예 1위, CU 순\"",
+    "description": "편의점 점주들과 가맹본사의 갑질 분쟁은 여전히 이어지고 있는 것으로 나타났다. 가맹본사 중... 편의점별 분쟁조정 현황을 보면 코리아세븐이 운영하는 '세븐일레븐'이 129건으로 가장 많았고, CU(BGF리테일)가...",
+    "link": "http://www.lawleader.co.kr/news/articleView.html?idxno=8928",
+    "related_count": 1,
+    "event_type": "UNFAIR_TRADE"
+  },
+  {
+    "date": "2022-10-04",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "BEP, 이마트 경산 물류센터 지붕에 1.5MW급 태양광 발전 올렸다",
+    "description": "브라이트에너지파트너스가 상업운전을 개시한 이마트에브리데이 경산 물류센터 지붕에 태양광 발전 설비.... BEP관계자는 \"BEP는 파트너들과 동반 성장을 위해 업계 최고 수준 임대료를 제시하고 있다\"며 \"물류센터...",
+    "link": "https://www.electimes.com/news/articleView.html?idxno=309512",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
   }
 ]
