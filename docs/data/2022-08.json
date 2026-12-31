@@ -456,7 +456,7 @@
     "title": "CJ온스타일, \"ESG 소비 생태계 구축에 박차\"",
     "description": "동일한 용량을 12개로 나눈 250ml 기존 제품을 각각 사용할 때 대비해 플라스틱을 약 90% 절감할 수 있어 친환경적이다. CJ온스타일은 신제품 판매 촉진을 위해 출시 첫 2주간 단독 판매했으며 앞으로도 모바일 앱을 통해...",
     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=8579",
-    "related_count": 1,
+    "related_count": 2,
     "event_type": "ENVIRONMENT_ACTION"
   },
   {
@@ -466,7 +466,37 @@
     "title": "[라이센스 라이프 PICK] CJ온스타일· 롯데온·티몬",
     "description": "CJ온스타일 대표 다이닝키친 브랜드인 오덴세는 친환경 리유저블컵을 최근 출시했다. 바이오플라스틱 전문... 오는 7일까지는 '바이브 온(바로 이곳이 브랜드 컬렉션)' 행사에서 겨울 패딩을 비롯한 역시즌 패션 및 리빙...",
     "link": "http://www.lcnews.co.kr/news/articleView.html?idxno=36591",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-08-25",
+    "company": "현대홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "종이팩 자원순환으로 ESG 강화하는 현대홈쇼핑",
+    "description": "현대홈쇼핑은 강동구청과 '종이팩 재활용 활성화 업무협약'을 체결했다고 25일 밝혔다. 이번 업무협약을 통해 환경부가 중점적으로 시행하는 종이팩 분리배출 시범사업에 적극 동참한다는 계획이다. 현대홈쇼핑은 우선...",
+    "link": "http://www.greenpostkorea.co.kr/news/articleView.html?idxno=201494",
     "related_count": 1,
     "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-08-25",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "대전 롯데백화점서 승강기 사고 발생…\"추락\" vs. \"오작동\"",
+    "description": "사진=게티이미지뱅크/굿모닝충청 박종혁 기자  지난 9일 대전 롯데 백화점에서 승강기 사고가 발생했으며... 끝으로 백화점 관계자는 \"보안팀 확인 결과 CCTV 영상 제공 관련해선 개인정보 보호법 위반 소지가 있어...",
+    "link": "http://www.goodmorningcc.com/news/articleView.html?idxno=275026",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
+  },
+  {
+    "date": "2022-08-24",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "청량리 롯데백화점 정전, 고객들 대피소동…40분만에 다시 켜져",
+    "description": "청량리 롯데백화점 건물 내 변압기가 파손돼 정전이 발생했다. 약 40분의 복구작업 끝에 다시 불이 들어왔다. 한전 관계자는 \"정전시 엘리베이터와 에스컬레이터 등 일반인 안전사고는 없었다\"고 밝혔다. 이날 백화점을...",
+    "link": "https://www.news1.kr/articles/4782639",
+    "related_count": 1,
+    "event_type": "SAFETY_ACCIDENT"
   }
 ]
