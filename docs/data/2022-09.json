@@ -418,5 +418,25 @@
     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=101102",
     "related_count": 1,
     "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-09-01",
+    "company": "롯데슈퍼",
+    "sentiment": "POSITIVE",
+    "title": "롯데슈퍼 \"냉장고만 잘 닫아도 연간 탄소 1295톤 감소\"",
+    "description": "등은 국민의 일상생활과 미래와 직결되는 이슈인 만큼 롯데슈퍼는 이번 '냉장고 문달기' 협력 사업을 적극 추진하려 한다\"며 \"친환경 활동에 대한 꾸준한 관심과 함께 지속가능한 경영활동을 추구할 것\"이라고 말했다.",
+    "link": "http://www.greenpostkorea.co.kr/news/articleView.html?idxno=201567",
+    "related_count": 1,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-09-01",
+    "company": "롯데백화점",
+    "sentiment": "NEGATIVE",
+    "title": "[단독] '상사 스트레스로 공황장애'...롯데백화점 대표 직접 사과, 무슨...",
+    "description": "최근 업계 1위 롯데백화점이 사내 '갑질' 문제로 시끄럽습니다. 대표가 직접 나서서 해당 직원에게 사과를 하고, 긴급 처방을 내놓는 일이 벌어졌습니다. 오늘(1일) 업계에 따르면 롯데백화점 정준호 대표는 지난달 26일...",
+    "link": "https://biz.sbs.co.kr/article_hub/20000078719?division=NAVER",
+    "related_count": 1,
+    "event_type": "LABOR_DISPUTE"
   }
 ]
