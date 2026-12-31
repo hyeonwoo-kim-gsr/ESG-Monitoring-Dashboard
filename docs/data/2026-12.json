@@ -1842,7 +1842,7 @@
     "title": "GS리테일, 어르신 생활부터 디지털 격차 해소···지역 밀착형 ESG 확대",
     "description": "지역사회와 연계한 사회공헌 활동의 지속성, 사업 부문별 수익성 개선, 환경경영 목표 달성 여부가 향후 GS리테일의 지속가능경영을 평가하는 주요 요소가 될 전망이다.",
     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123145",
-    "related_count": 1
+    "related_count": 2
   },
   {
     "date": "2026-12-29",
@@ -1897,5 +1897,59 @@
     "description": "5% 퇴근 시간을 지키고, 돌봄 일정에 맞춰 일하는 환경부터 경력단절 여성 재취업 지원 롯데홈쇼핑이 난임... 경력단절 여성의 재취업을 돕는 '상생일자리'를 통해 홈쇼핑 직무교육과 유통 현장 실습 기회를 제공하고, 교육...",
     "link": "https://n.news.naver.com/mnews/article/079/0004225154?sid=101",
     "related_count": 3
+  },
+  {
+    "date": "2026-12-30",
+    "company": "GS리테일",
+    "sentiment": "UNCERTAIN",
+    "title": "물가 안정부터 저탄소 유통까지…GS리테일, 국무총리 표창",
+    "description": "지역사회와 연계한 ESG(환경·사회·지배구조) 활동도 이어간다. GS리테일은 사회복지관 4곳과 협력해 이달부터 내년 3월까지 취약계층 어르신 350명을 대상으로 총 5000만원 상당의 사회공헌사업을 진행한다. 생필품...",
+    "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602562861724",
+    "related_count": 3
+  },
+  {
+    "date": "2026-12-31",
+    "company": "BGF",
+    "sentiment": "UNCERTAIN",
+    "title": "구호물품 싣고 달리는 BGF브릿지 차량",
+    "description": "박채영 BGF리테일 ESG팀장은 \"추운 날씨로 인해 체력이 빠르게 소진될 수 있는 상황 속에서도 기름 유출 방제 작업에 도움이 될 수 있도록 긴급 구호물품을 지체 없이 지원했다\"며 \"앞으로도 CU는 전국 물류 인프라와...",
+    "link": "https://www.econovill.com/news/articleView.html?idxno=763018",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-30",
+    "company": "이마트",
+    "sentiment": "UNCERTAIN",
+    "title": "[유통] 롯데백화점 최대 50%·롯데마트 한우 반값…현대·신세계백화점...",
+    "description": "신세계그룹은 사회공헌사업인 '희망배달캠페인'의 누적 후원기금이 1200억원을 넘어섰다. 이마트는 새해 첫 '고래잇 페스타'와 역대 최대 규모의 대방어 할인 행사를 진행한다. 롯데백화점, 400여개 브랜드 최대 50...",
+    "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434685",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-31",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데마트 베트남 3개점, 태양광 전력 저장해 피크 시간대 쓴다",
+    "description": "그린옐로우 베트남이 롯데마트 나트랑, 껀토, 빈 3개 매장에 배터리 에너지 저장 장치(BESS)를 공식... 회사는 이를 통해 연간 25만5440t의 이산화탄소 배출 감축을 지원하며 베트남의 2050년 탄소중립 목표 달성에 참여하고...",
+    "link": "https://www.g-enews.com/view.php?ud=2026123105590225438c1ed9d56c_1",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-30",
+    "company": "롯데마트",
+    "sentiment": "UNCERTAIN",
+    "title": "롯데마트, '끝전' 모아 이웃에 온정…난방용품 등 지원",
+    "description": "‘임직원 끝전기부’는 롯데마트가 2010년부터 이어오고있는 사회공헌 활동이다. 임직원이 매월 급여 중 1000원 미만의 금액을 기부하면 회사가 동일한 금액을 더하는 ‘매칭 그랜트’방식으로 운영된다. 롯데마트는...",
+    "link": "https://n.news.naver.com/mnews/article/648/0000053894?sid=101",
+    "related_count": 1
+  },
+  {
+    "date": "2026-12-30",
+    "company": "현대백화점",
+    "sentiment": "UNCERTAIN",
+    "title": "[현대백화점그룹 40조 승부처③] 현대그린푸드 '알짜' 체력으로 의료용...",
+    "description": "정지선 회장과 동생 정교선 부회장이 함께 이끄는 현대백화점그룹은 2027년 초 지주회사를 중심으로 한 지배구조 개편을 마무리한다. 비즈니스포스트는 현대백화점그룹이 추진해온 '비전 2030'의 성과를 되짚어보고...",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455621",
+    "related_count": 1
   }
 ]
