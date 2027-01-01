@@ -346,7 +346,7 @@
     "title": "CJ온스타일, 임직원 재능 살린 사회공헌 활동 전개",
     "description": "최근에는 어르신, 시각 장애 아동 등에게 양말 목 부분을 재활용해 만든 방석, 점자벽보 등을 제작해주는 '핸드메이드 선물봉사'를 실시했다. CJ온스타일은 임직원의 콘텐츠 제작 전문성을 활용한 신규 재능봉사...",
     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=61668",
-    "related_count": 1,
+    "related_count": 5,
     "event_type": "COMMUNITY_CSR"
   },
   {
@@ -367,6 +367,46 @@
     "description": "롯데마트는 듀라셀과 7월 한 달 간 건전지 삼킴 사고 위험성을 알리고 안전한 사용을 권장하는 캠페인 및 프로모션을 진행한다고 4일 밝혔다. 이번 캠페인은 '우리의 작은 관심과 실천으로 만드는 아이를 위한 안전한 세상...",
     "link": "http://www.newsfreezone.co.kr/news/articleView.html?idxno=391553",
     "related_count": 5,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2022-07-06",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트·롯데온 식품 위생·신선도 관리 앞장",
+    "description": "여름철은 연중 식중독을 비롯한 식품 관련 안전사고가 집중되는 만큼 신선식품을 포함해 즉석식품 등 먹거리 상품의 안전성 확보가 중요하다. 롯데마트는 오는 9월를 하절기 식품 위생 중점 기간으로 삼고 롯데안전센터와...",
+    "link": "http://www.aflnews.co.kr/news/articleView.html?idxno=229278",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2022-07-06",
+    "company": "롯데마트",
+    "sentiment": "POSITIVE",
+    "title": "롯데마트·롯데온, 여름철 먹거리 안전 관리 대폭 강화한다",
+    "description": "©AP신문(AP뉴스)/ 이미지 제공 = 롯데쇼핑 롯데마트와 롯데온이 본격적인 여름철을 맞아 식품 신선도 관리를 대폭 강화한다. 1년 중 식중독을 비롯해 식품 관련 안전 사고가 집중되어 있는 시기인 만큼, 신선식품을 포함해...",
+    "link": "http://www.apnews.kr/news/articleView.html?idxno=3003455",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2022-07-06",
+    "company": "현대백화점",
+    "sentiment": "POSITIVE",
+    "title": "현대백화점그룹, 통합 ESG 브랜드 선보여…전 계열사 ESG 전략 수립",
+    "description": "정하고 탄소중립 경영을 실천한다. 에너지 고효율 설비 도입과 친환경 물류체계 구축 등을 통해 온실가스와... 현대백화점을 비롯해 현대홈쇼핑과 현대그린푸드는 ESG 경영 투명성을 제고하기 위해 오는 2025년...",
+    "link": "https://magazine.hankyung.com/business/article/202207069416b",
+    "related_count": 1,
+    "event_type": "GOVERNANCE_IMPROVE"
+  },
+  {
+    "date": "2022-07-06",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "\"직원 재능 발휘+지역 사회 만족\" CJ온스타일, '일석이조' ESG 강화",
+    "description": "임직원 각자의 취향과 상황에 맞춰 실천할 수 있는 봉사활동 프로그램으로 이웃과 환경을 위한 ESG(환경·사회·지배구조) 경영을 실천하겠다는 목표다. CJ온스타일은 '1년에 한 가지 실천하기 챌린지'(1 YEAR 1 ACTION...",
+    "link": "https://view.asiae.co.kr/article/2022070516241723089",
+    "related_count": 1,
     "event_type": "COMMUNITY_CSR"
   }
 ]

@@ -419,5 +419,65 @@
     "link": "http://www.bizwnews.com/news/articleView.html?idxno=37131",
     "related_count": 25,
     "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-06-07",
+    "company": "롯데홈쇼핑",
+    "sentiment": "POSITIVE",
+    "title": "롯데홈쇼핑, MZ세대 취향 겨냥 친환경 브랜드 론칭",
+    "description": "롯데홈쇼핑의 MZ세대 겨냥 친환경 패키지 '아더라피' 상품 이미지. 사진. 롯데홈쇼핑 롯데홈쇼핑이... 아더라피는 플라스틱·폐기물 절감에 동참하는 동시에 합리적인 가격과 2030 감성을 담은 상품을 다양하게 선보인다는...",
+    "link": "https://www.dailyimpact.co.kr/news/articleView.html?idxno=80299",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-06-03",
+    "company": "BGF",
+    "sentiment": "POSITIVE",
+    "title": "BGF리테일, 밀양 산불피해 현장에 구호물품 지원…바로고, 보훈 대상 라...",
+    "description": "열리는 탄소중립 환경 예술 페스티벌 'HAPPY GREEN BIRTHDAY'를 후원한다고 3일 밝혔다. 성남시가 주최하고... GS리테일, GS프라임신한카드 발급량 급증 GS리테일은 지난해 8월 신한카드와 선보인 GS프라임신한카드(이하...",
+    "link": "http://www.sisaon.co.kr/news/articleView.html?idxno=139527",
+    "related_count": 1,
+    "event_type": "COMMUNITY_CSR"
+  },
+  {
+    "date": "2022-06-03",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "1년 만에 환경 ‘C’→‘A’…GS리테일의 변신",
+    "description": "실행되는 ESG 전략을 소비자들이 함께 경험하도록 노력하고 있다”고 말했다. 홈쇼핑 방송에 깜짝 등장한 환경 캠페인 사용자 제작 콘텐츠(UCC)도 환경 경영의 일환이다. 지난해 7월 GS리테일과 합병한 GS홈쇼핑에서는...",
+    "link": "https://magazine.hankyung.com/business/article/202205234622b",
+    "related_count": 1,
+    "event_type": "ESG_RATING_AWARD"
+  },
+  {
+    "date": "2022-06-02",
+    "company": "이마트",
+    "sentiment": "POSITIVE",
+    "title": "여주시·이마트물류센터, '민·관 합동 산업재해 예방 캠페인' 실시",
+    "description": "노동안전지킴이, 이마트여주물류센터 등이 참여해 ‘민·관 합동 산업재해 예방 캠페인’을 실시했다고 2일 밝혔다. 일 근무인원 1400명에 달하는 이마트 최대규모 여주물류센터에서 실시된 이번 캠페인은 여주시...",
+    "link": "https://www.ajunews.com/view/20220602152346203",
+    "related_count": 1,
+    "event_type": "EMPLOYEE_WELFARE"
+  },
+  {
+    "date": "2022-06-02",
+    "company": "CJ온스타일",
+    "sentiment": "POSITIVE",
+    "title": "CJ온스타일, 환경의 날 맞아 '비닐 테이프' 없앤다",
+    "description": "[사진=CJ온스타일 제공] CJ온스타일은 지난 2017년 업계 최초로 비닐 에어캡 대신 종이 완충재, 친환경 보냉 패키지 등을 도입한 것을 시작으로 다양한 친환경 활동을 펼치고 있다. 19년에는 조립식 구조라 비닐테이프나...",
+    "link": "http://www.sportsq.co.kr/news/articleView.html?idxno=440706",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
+  },
+  {
+    "date": "2022-06-02",
+    "company": "GS리테일",
+    "sentiment": "POSITIVE",
+    "title": "GS리테일, '에코크리에이터' 선발...\"영상으로 환경문제 전달\"",
+    "description": "김원식 GS리테일 경영지원본부 전무는 “에코크리에이터는 환경 관련 GS리테일 대표 ESG(환경·사회·지배구조) 사업 중 하나”라며 “지난해 환경부 지정 우수환경교육 프로그램으로 선정된 만큼 많은 청소년과...",
+    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03404646632357784",
+    "related_count": 2,
+    "event_type": "ENVIRONMENT_ACTION"
   }
 ]
